@@ -4,4 +4,9 @@ from ..types import Match, Normalized
 
 
 def detect(n: Normalized, brands: dict) -> list[Match]:
-    raise NotImplementedError("M2: write the allowlist detector")
+    result = []
+    registrable = n.registrable_label + "." + n.suffix
+    for name, info in brands.items():
+        if registrable in info["official"]:
+            result.append(Match(name, "allowlist", 1.0, f"{registrable} is an official {name} domain"))
+    return result
