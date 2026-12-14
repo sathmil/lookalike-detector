@@ -12,8 +12,6 @@ pip install -r requirements.txt
 pytest
 ```
 
-At M0 every detection test fails with `NotImplementedError`. That is expected. Only `test_store` passes.
-
 Run one milestone at a time:
 
 ```bash

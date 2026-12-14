@@ -1,5 +1,12 @@
-"""M2 — YOURS TO WRITE. See spec: Detectors > allowlist."""
+"""
 
+Allowlist: match a brand when the host's registrable domain is one of its official domains.
+
+Exact comparison on the decoded domain, so login.paypal.com matches paypal.com but a homograph
+like аpple.com (Cyrillic а) does not. Never compare skeletons here. score() turns any allowlist
+match into "ignore".
+
+"""
 from ..types import Match, Normalized
 
 

@@ -1,4 +1,14 @@
-"""M2 — YOURS TO WRITE. See spec: Detectors > brand_words."""
+"""
+
+Brand + words: find a brand inside the registrable label (combosquatting).
+
+Splits the label on hyphens, then segments each non-brand piece with wordsegment. Strengths:
+  0.9  label is exactly the brand (google.net) or brand + a PHISHY word (paypal-login)
+  0.6  brand + other words (applebank), or label starts with the brand (appleinsider)
+  none brand only inside another word (pineapple)
+Two or more brands in one label caps every match at 0.6 (googleapple).
+
+"""
 
 from wordsegment import load, segment
 from ..types import Match, Normalized
