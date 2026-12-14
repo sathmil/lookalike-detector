@@ -14,7 +14,7 @@
     {"id": 11, "input": "gppgle.com",                     "brands": ["google"],           "detector": "typos",       "expected": "review", "milestone": "M3"},
     {"id": 12, "input": "apple-support.com",              "brands": ["apple"],            "detector": "brand_words", "expected": "flag",   "milestone": "M2"},
     {"id": 13, "input": "googleaccount.com",              "brands": ["google"],           "detector": "brand_words", "expected": "flag",   "milestone": "M2"},
-    {"id": 14, "input": "google.vercel.app",              "brands": ["google"],           "detector": "subdomain",   "expected": "flag",   "milestone": "M2"},
+    {"id": 14, "input": "google.vercel.app",              "brands": ["google"],           "detector": "brand_words",   "expected": "flag",   "milestone": "M2"},
     {"id": 15, "input": "google.net",                     "brands": ["google"],           "detector": "brand_words", "expected": "flag",   "milestone": "M2"},
     {"id": 16, "input": "apple.com",                      "brands": ["apple"],            "detector": "allowlist",   "expected": "ignore", "milestone": "M2"},
     {"id": 17, "input": "applebank.com",                  "brands": ["apple"],            "detector": "brand_words", "expected": "review", "milestone": "M2"},

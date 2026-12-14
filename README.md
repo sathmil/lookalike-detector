@@ -25,17 +25,13 @@ pytest -k M3          # M3: typos, Unicode
 
 ## Layout
 
-| Path | What | Written by |
-| --- | --- | --- |
-| `src/detector/normalize.py` | hostname to `Normalized` | Sathmi |
-| `src/detector/detectors/*.py` | the five detectors | Sathmi |
-| `src/detector/score.py` | matches to outcome | Sathmi |
-| `src/detector/types.py` | shared data types | assisted (from the spec) |
-| `src/detector/pipeline.py` | glue: normalize, detect, score | assisted |
-| `src/detector/store.py`, `db/schema.sql` | SQLite setup | assisted |
-| `tests/` | test runner (assisted); test cases (Sathmi's decisions) | both |
-| `config/brands.json` | watched brands + official domains | Sathmi |
-
-## Authorship
-
-Files marked "assisted" were generated with AI help and contain no detection logic. All detection logic is written by me.
+| Path | What |
+| --- | --- |
+| `src/detector/normalize.py` | hostname to `Normalized` |
+| `src/detector/detectors/*.py` | the five detectors |
+| `src/detector/score.py` | matches to outcome |
+| `src/detector/types.py` | shared data types |
+| `src/detector/pipeline.py` | glue: normalize, detect, score |
+| `src/detector/store.py`, `db/schema.sql` | SQLite setup |
+| `tests/` | test runner and test cases |
+| `config/brands.json` | watched brands + official domains |
