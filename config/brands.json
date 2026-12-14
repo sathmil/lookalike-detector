@@ -1,0 +1,8 @@
+{
+  "_about": "Watched brands and their official (allowlisted) registrable domains. Test brands only for now; the real list is an open decision. Verify official domains before adding them.",
+  "brands": {
+    "paypal": {"official": ["paypal.com"]},
+    "google": {"official": ["google.com"]},
+    "apple":  {"official": ["apple.com"]}
+  }
+}

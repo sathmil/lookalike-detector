@@ -1,0 +1,6 @@
+pytest
+idna            # IDNA 2008 decoding (M1)
+tldextract      # public suffix split (M1); note: may download the suffix list on first use
+wordsegment     # brand + words detector (M2)
+rapidfuzz       # edit distance (M3)
+confusable_homoglyphs  # Unicode confusables (M3)

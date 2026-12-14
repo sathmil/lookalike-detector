@@ -1,0 +1,13 @@
+{
+  "_about": "M1 cases for normalize(). Only the fields listed are checked. 'unicode' = the host after IDNA decoding. 'registrable_label' = the label just left of the public suffix.",
+  "cases": [
+    {"input": "xn--pypal-4ve.com",  "unicode": "pаypal.com", "registrable_label": "pаypal", "suffix": "com", "subdomains": [], "had_punycode": true,  "wildcard": false},
+    {"input": "xn--ggle-55da.com",  "unicode": "gооgle.com", "registrable_label": "gооgle", "suffix": "com", "subdomains": [], "had_punycode": true,  "wildcard": false},
+    {"input": "xn--pple-43d.com",   "unicode": "аpple.com",  "registrable_label": "аpple",  "suffix": "com", "subdomains": [], "had_punycode": true,  "wildcard": false},
+    {"input": "PayPal-Login.COM",   "unicode": "paypal-login.com", "registrable_label": "paypal-login", "suffix": "com", "subdomains": [], "had_punycode": false, "wildcard": false},
+    {"input": "*.paypal-help.net",  "unicode": "paypal-help.net",  "registrable_label": "paypal-help",  "suffix": "net", "subdomains": [], "had_punycode": false, "wildcard": true},
+    {"input": "paypal.com.account-verify.xyz", "unicode": "paypal.com.account-verify.xyz", "registrable_label": "account-verify", "suffix": "xyz", "subdomains": ["paypal", "com"], "had_punycode": false, "wildcard": false},
+    {"input": "login.paypal-help.co.uk", "unicode": "login.paypal-help.co.uk", "registrable_label": "paypal-help", "suffix": "co.uk", "subdomains": ["login"], "had_punycode": false, "wildcard": false}
+  ],
+  "junk": ["", "com", "192.0.2.1", "   ", "."]
+}
