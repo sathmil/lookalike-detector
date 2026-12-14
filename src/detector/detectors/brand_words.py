@@ -17,11 +17,11 @@ load()  # load the wordsegment model
 
 PHISHY = {"login", "secure", "account", "support", "help"}
 
-def _words(n: Normalized, brands: dict) -> list[str]:
-    # helper: label -> words list
+def split_words(label: str, brands: dict) -> list[str]:
+    # split label on "-", keep exact brand tokens, segment the rest
     result = []
-    for token in n.tokens:
-        if token in brands: 
+    for token in label.split("-"):
+        if token in brands:
             result.append(token)
         else:
             result.extend(segment(token))
@@ -29,7 +29,7 @@ def _words(n: Normalized, brands: dict) -> list[str]:
 
 def detect(n: Normalized, brands: dict) -> list[Match]:
     label = n.registrable_label
-    words = _words(n, brands)
+    words = split_words(label, brands)
     result = []
 
     for name in brands:
