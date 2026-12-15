@@ -14,7 +14,6 @@ class Normalized:
     suffix: str                   # public suffix, e.g. "co.uk"
     subdomains: list[str] = field(default_factory=list)   # labels left of the registrable label
     tokens: list[str] = field(default_factory=list)       # hyphen-split pieces of the registrable label
-    skeleton: str = ""            # confusable skeleton (filled in M3)
     had_punycode: bool = False
     wildcard: bool = False
 

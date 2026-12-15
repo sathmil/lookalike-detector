@@ -1,5 +1,11 @@
-"""M3 — YOURS TO WRITE. See spec: Detectors > unicode."""
+"""
+Unicode: catch homographs (pаypal with a Cyrillic а) by mapping lookalike characters to Latin.
 
+Only runs when the registrable label has a non-ASCII character. Skeleton = each character's first
+ASCII lookalike; compared to the brand with OSA distance (0 → 0.9, 1 → 0.7, brand + phishy word → 0.9).
+Mixing scripts (Latin + Cyrillic) adds 0.1. Never use the skeleton for allowlisting.
+Known gap: only checks the registrable label, so a homograph in a subdomain (pаypal.evil.com) is missed.
+"""
 from functools import lru_cache
 from confusable_homoglyphs import confusables
 from rapidfuzz.distance import OSA
