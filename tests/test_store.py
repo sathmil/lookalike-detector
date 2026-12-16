@@ -1,6 +1,6 @@
 from detector.store import init_db
 
-EXPECTED = {"domains", "matches", "results", "stage2", "labels", "junk"}
+EXPECTED = {"domains", "matches", "results", "stage2", "labels", "junk", "runs", "stats"}
 
 
 def test_schema_creates_all_tables():
