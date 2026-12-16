@@ -4,7 +4,7 @@ Tests for ingest.py.
 Run: PYTHONPATH=src pytest tests/test_ingest.py -v
 """
 
-from detector.ingest import parse_message
+from detector.ingest import parse_message, RecentSet
 
 
 # A message shaped like the real lite stream (copied from a live peek, trimmed).
@@ -51,3 +51,60 @@ def test_parse_survives_missing_fields():
     # malformed message does not crash; hostname processed, missing details become None
     s = parse_message({"message_type": "certificate_update", "data": {"leaf_cert": {"all_domains": ["a.com"]}}})
     assert s[0].hostname == "a.com" and s[0].issuer is None and s[0].cert_issued_at is None
+
+class FakeClock:
+    """A clock the test controls: set .t to jump forward in time instantly."""
+    def __init__(self):
+        self.t = 0.0
+    def __call__(self):        # lets RecentSet call it like time.monotonic()
+        return self.t
+
+
+def test_recent_repeat_is_seen():
+    """First sighting is new; the same host right after is a repeat."""
+    r = RecentSet(window=300, clock=FakeClock())
+    assert r.seen("a.com") is False
+    assert r.seen("a.com") is True
+    assert r.seen("b.com") is False      # a different host is still new
+
+
+def test_survives_one_rotation():
+    """No cliff: a host from the previous generation is still remembered after a rotation."""
+    clock = FakeClock()
+    r = RecentSet(window=300, clock=clock)
+    r.seen("a.com")
+    clock.t = 301                         # one rotation: a.com moves to `previous`
+    assert r.seen("a.com") is True
+
+
+def test_forgotten_after_two_rotations():
+    """After two rotations the host is gone, so memory doesn't grow forever."""
+    clock = FakeClock()
+    r = RecentSet(window=300, clock=clock)
+    r.seen("a.com")
+    clock.t = 301
+    r.seen("b.com")                       # rotation 1: a.com -> previous
+    clock.t = 602
+    r.seen("c.com")                       # rotation 2: a.com thrown away
+    assert r.seen("a.com") is False
+
+
+def test_refresh_keeps_frequent_hosts():
+    """A host seen again from `previous` is copied forward, so it survives the next rotation."""
+    clock = FakeClock()
+    r = RecentSet(window=300, clock=clock)
+    r.seen("a.com")
+    clock.t = 301
+    assert r.seen("a.com") is True        # found in previous -> copied into current
+    clock.t = 602
+    assert r.seen("a.com") is True        # still remembered thanks to the refresh
+
+
+def test_long_gap_clears_everything():
+    """If no calls happen for over two windows (stream down), both generations are stale."""
+    clock = FakeClock()
+    r = RecentSet(window=300, clock=clock)
+    r.seen("a.com")
+    clock.t = 700
+    assert r.seen("a.com") is False
+    assert len(r) == 1                    # only the a.com just added
