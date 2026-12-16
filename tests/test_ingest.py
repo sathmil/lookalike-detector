@@ -4,8 +4,9 @@ Tests for ingest.py.
 Run: PYTHONPATH=src pytest tests/test_ingest.py -v
 """
 
-from detector.ingest import parse_message, RecentSet, Sighting, Writer, Stats, start_run, end_run
-from detector.pipeline import detect
+from detector.ingest import (parse_message, RecentSet, Sighting, Writer, Stats,
+                             start_run, end_run, process)
+from detector.pipeline import detect, load_brands
 from detector.store import init_db
 
 # A message shaped like the real lite stream (copied from a live peek, trimmed).
@@ -205,3 +206,38 @@ def test_stats_rejects_unknown_counter():
     s = Stats(init_db(":memory:"), run_id=1, clock=FakeClock())
     with pytest.raises(KeyError):
         s.add("flaged")
+
+def _msg(*hosts):
+    """A minimal certificate message listing these hostnames."""
+    return {"message_type": "certificate_update",
+            "data": {"leaf_cert": {"all_domains": list(hosts)}}}
+
+
+def test_process_counts_and_stores():
+    """End to end through process(): every counter means what the plan says.
+
+    Cert 1: a flag, a clean host and junk. Cert 2: the same flag again (a repeat)
+    plus a review. A heartbeat in between counts as nothing.
+    """
+    conn = init_db(":memory:")
+    clock = FakeClock()
+    brands = load_brands()
+    recent = RecentSet(clock=clock)
+    writer = Writer(conn, run_id=1, clock=clock)
+    stats = Stats(conn, run_id=1, clock=clock)
+
+    process(_msg("paypal-login.com", "example.com", "localhost"), brands, recent, writer, stats)
+    process({"message_type": "heartbeat"}, brands, recent, writer, stats)
+    process(_msg("paypal-login.com", "paypal.my-blog.net"), brands, recent, writer, stats)
+    writer.flush()
+
+    assert stats.counts == {
+        "certs": 2,           # the heartbeat isn't a certificate
+        "hostnames": 5,       # every name received, including the repeat
+        "unique_new": 4,      # the second paypal-login.com was skipped
+        "junk": 1,            # localhost: no public suffix
+        "flagged": 1,         # paypal-login.com, counted once
+        "reviewed": 1,        # paypal.my-blog.net
+    }
+    stored = {r[0] for r in conn.execute("SELECT hostname FROM domains")}
+    assert stored == {"paypal-login.com", "paypal.my-blog.net"}   # example.com and junk not stored

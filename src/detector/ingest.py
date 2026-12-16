@@ -11,6 +11,11 @@ from datetime import datetime, timezone
 import time
 import sqlite3
 from .types import Result
+import asyncio
+import json
+import sys
+import websockets
+from .pipeline import detect
 
 @dataclass
 class Sighting:
@@ -242,3 +247,78 @@ class Stats:
             self.totals[k] += self.counts[k]
             self.counts[k] = 0
         self.last_flush = self.clock()
+
+def process(msg: dict, brands: dict, recent: RecentSet, writer: Writer, stats: Stats) -> None:
+    """Run one stream message through parse -> dedupe -> detect -> store, updating the counters.
+
+    No network here on purpose: every rule that decides a number lives in this function,
+    so it can be tested with fake messages.
+    """
+    if msg.get("message_type") == "certificate_update":
+        stats.add("certs")                          # a certificate, even if it lists no names
+    for s in parse_message(msg):
+        stats.add("hostnames")                      # every name received, repeats included
+        if recent.seen(s.hostname):
+            continue                                # repeat within the window: count only
+        stats.add("unique_new")
+        try:
+            results = detect(s.hostname, brands)
+        except Exception as e:
+            # one strange hostname must not kill an hour-long run: report it and move on
+            print(f"detect failed on {s.hostname!r}: {e!r}", file=sys.stderr)
+            continue
+        if results is None:
+            stats.add("junk")                       # normalize() rejected it
+            continue
+        outcome = writer.add(s, results)            # stores it only if flagged or reviewed
+        if outcome == "flag":
+            stats.add("flagged")
+        elif outcome == "review":
+            stats.add("reviewed")
+
+
+async def stream(url: str, minutes: float | None, brands: dict,
+                 recent: RecentSet, writer: Writer, stats: Stats) -> None:
+    """Receive messages until `minutes` pass (None = until Ctrl+C), reconnecting on drops.
+
+    Always saves what's pending on the way out, including on Ctrl+C.
+    """
+    deadline = time.monotonic() + minutes * 60 if minutes else None
+    backoff = 1                                     # seconds to wait before reconnecting
+    try:
+        while deadline is None or time.monotonic() < deadline:
+            try:
+                # max_size: allow messages up to 16 MiB (certificates with hundreds of names)
+                async with websockets.connect(url, ping_interval=30, max_size=2**24) as ws:
+                    print(f"connected to {url}", file=sys.stderr)
+                    backoff = 1                     # a good connection resets the wait
+                    while deadline is None or time.monotonic() < deadline:
+                        try:
+                            # wait at most 5 s, so the deadline and flushes still happen
+                            # even if the stream goes quiet
+                            raw = await asyncio.wait_for(ws.recv(), timeout=5)
+                        except TimeoutError:
+                            raw = None
+                        if raw is not None:
+                            try:
+                                msg = json.loads(raw)
+                            except json.JSONDecodeError:
+                                continue            # a corrupt message: skip it
+                            process(msg, brands, recent, writer, stats)
+                        writer.maybe_flush()
+                        if stats.maybe_flush():
+                            t = stats.totals        # one progress line per minute
+                            print(f"{t['hostnames']:,} hostnames, {t['unique_new']:,} unique, "
+                                  f"{t['flagged']} flagged, {t['reviewed']} reviewed, "
+                                  f"{t['junk']:,} junk, {len(recent):,} in window", file=sys.stderr)
+            except (OSError, TimeoutError, websockets.exceptions.WebSocketException) as e:
+                # server down, connection dropped, or handshake refused: wait, then retry
+                print(f"disconnected ({e!r}); retrying in {backoff}s", file=sys.stderr)
+                await asyncio.sleep(backoff)
+                backoff = min(backoff * 2, 60)      # 1, 2, 4, ... capped at 60 s
+    finally:
+        # runs on normal finish, on errors, and on Ctrl+C (asyncio cancels the task,
+        # and cancellation still runs finally blocks): nothing pending is lost
+        writer.flush()
+        stats.flush()
+
