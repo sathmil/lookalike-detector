@@ -1,8 +1,27 @@
 {
-  "_about": "Watched brands and their official (allowlisted) registrable domains. Test brands only for now; the real list is an open decision. Verify official domains before adding them.",
+  "_about": "Watched brands and official (allowlisted) registrable domains. Official domains verified by hand on 12/15/2026.",
   "brands": {
-    "paypal": {"official": ["paypal.com"]},
-    "google": {"official": ["google.com"]},
-    "apple":  {"official": ["apple.com"]}
+    "microsoft":     {"official": ["microsoft.com", "live.com", "office.com"]},
+    "google":        {"official": ["google.com"]},
+    "apple":         {"official": ["apple.com", "icloud.com"]},
+    "amazon":        {"official": ["amazon.com"]},
+    "paypal":        {"official": ["paypal.com"]},
+    "netflix":       {"official": ["netflix.com"]},
+    "facebook":      {"official": ["facebook.com"]},
+    "instagram":     {"official": ["instagram.com"]},
+    "whatsapp":      {"official": ["whatsapp.com"]},
+    "linkedin":      {"official": ["linkedin.com"]},
+    "dhl":           {"official": ["dhl.com"]},
+    "usps":          {"official": ["usps.com"]},
+    "fedex":         {"official": ["fedex.com"]},
+    "wellsfargo":    {"official": ["wellsfargo.com"]},
+    "chase":         {"official": ["chase.com"]},
+    "bankofamerica": {"official": ["bankofamerica.com"]},
+    "coinbase":      {"official": ["coinbase.com"]},
+    "adobe":         {"official": ["adobe.com"]},
+    "docusign":      {"official": ["docusign.com"]},
+    "dropbox":       {"official": ["dropbox.com"]},
+    "yahoo":         {"official": ["yahoo.com"]},
+    "walmart":       {"official": ["walmart.com"]}
   }
 }
