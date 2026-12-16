@@ -16,7 +16,7 @@ class Normalized:
     tokens: list[str] = field(default_factory=list)       # hyphen-split pieces of the registrable label
     had_punycode: bool = False
     wildcard: bool = False
-
+    private_suffix: bool = False  # suffix is a hosting platform (vercel.app, github.io): anyone can register under it
 
 @dataclass
 class Match:

@@ -53,5 +53,6 @@ def normalize(raw: str) -> Normalized | None:
         subdomains = ext.subdomain.split(".") if ext.subdomain else [],
         tokens = ext.domain.split("-") if ext.domain else [],
         had_punycode = had_punycode,
-        wildcard = wildcard
+        wildcard = wildcard,
+        private_suffix = ext.is_private
     )

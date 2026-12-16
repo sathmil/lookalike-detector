@@ -17,12 +17,25 @@ load()  # load the wordsegment model
 
 PHISHY = {"login", "secure", "account", "support", "help"}
 
+def _peel(token: str, brands: dict) -> list[str]:
+    # peel off brand tokens from the start of a token, return the rest
+    for name in brands:
+        if token.startswith(name) and len(token) > len(name):
+            return [name] + segment(token[len(name):])
+        i = token.find(name)
+        if i > 0 and token[:i]in PHISHY:
+            after = token[i + len(name):]
+            return [token[:i], name] + (segment(after) if after else [])
+    return None
+
 def split_words(label: str, brands: dict) -> list[str]:
     # split label on "-", keep exact brand tokens, segment the rest
     result = []
     for token in label.split("-"):
         if token in brands:
             result.append(token)
+        elif (peeled := _peel(token, brands)) is not None:
+            result.extend(peeled)
         else:
             result.extend(segment(token))
     return result
@@ -35,7 +48,10 @@ def detect(n: Normalized, brands: dict) -> list[Match]:
     for name in brands:
         others = [w for w in words if w != name]
         if label == name:
-            result.append(Match(name, "brand_words", 0.9, f"label is exactly '{name}'"))
+            if n.private_suffix:
+                result.append(Match(name, "brand_words", 0.9, f"label is exactly '{name}' on hosting platform '{n.suffix}'"))
+            else: 
+                result.append(Match(name, "brand_words", 0.6, f"label is exactly '{name}' on another suffix ('{n.suffix}')"))
         elif name in words:
             phishy = [w for w in others if w in PHISHY]
             if phishy:

@@ -15,7 +15,7 @@
     {"id": 12, "input": "apple-support.com",              "brands": ["apple"],            "detector": "brand_words", "expected": "flag",   "milestone": "M2"},
     {"id": 13, "input": "googleaccount.com",              "brands": ["google"],           "detector": "brand_words", "expected": "flag",   "milestone": "M2"},
     {"id": 14, "input": "google.vercel.app",              "brands": ["google"],           "detector": "brand_words",   "expected": "flag",   "milestone": "M2"},
-    {"id": 15, "input": "google.net",                     "brands": ["google"],           "detector": "brand_words", "expected": "flag",   "milestone": "M2"},
+    {"id": 15, "input": "google.net",                     "brands": ["google"],           "detector": "brand_words", "expected": "review",   "milestone": "M2"},
     {"id": 16, "input": "apple.com",                      "brands": ["apple"],            "detector": "allowlist",   "expected": "ignore", "milestone": "M2"},
     {"id": 17, "input": "applebank.com",                  "brands": ["apple"],            "detector": "brand_words", "expected": "review", "milestone": "M2"},
     {"id": 18, "input": "appleinsider.com",               "brands": ["apple"],            "detector": "brand_words", "expected": "review", "milestone": "M2"},
@@ -24,6 +24,12 @@
     {"id": 21, "input": "",                               "brands": [],                   "detector": null,          "expected": "junk",   "milestone": "M1"},
     {"id": 22, "input": "com",                            "brands": [],                   "detector": null,          "expected": "junk",   "milestone": "M1"},
     {"id": 23, "input": "192.0.2.1",                      "brands": [],                   "detector": null,          "expected": "junk",   "milestone": "M1"},
-    {"id": 24, "input": "paypasecure.com",                "brands": ["paypal"],           "detector": "typos",       "expected": "flag",   "milestone": "M3"}
+    {"id": 24, "input": "paypasecure.com",                "brands": ["paypal"],           "detector": "typos",       "expected": "flag",   "milestone": "M3"},
+    {"id": 25, "input": "google.de",          "brands": ["google"],   "detector": "brand_words", "expected": "review", "milestone": "M4"},
+    {"id": 26, "input": "paypal.github.io",   "brands": ["paypal"],   "detector": "brand_words", "expected": "flag",   "milestone": "M4"},
+    {"id": 27, "input": "dhs.com",            "brands": ["dhl"],      "detector": "typos",       "expected": "ignore", "milestone": "M4"},
+    {"id": 28, "input": "coinbaselogin.com",  "brands": ["coinbase"], "detector": "brand_words", "expected": "flag",   "milestone": "M4"},
+    {"id": 29, "input": "securecoinbase.com", "brands": ["coinbase"], "detector": "brand_words", "expected": "flag",   "milestone": "M4"},
+    {"id": 30, "input": "instagramhelp.com",  "brands": ["instagram"],"detector": "brand_words", "expected": "flag",   "milestone": "M4"}
   ]
 }
