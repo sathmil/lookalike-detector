@@ -364,7 +364,8 @@ def main() -> None:
     print(f"run {run_id}: {elapsed / 60:.1f} min")
     print(f"  certificates   {t['certs']:,}")
     print(f"  hostnames      {t['hostnames']:,}  ({t['hostnames'] / elapsed:,.0f}/s)")
-    print(f"  unique         {t['unique_new']:,}  (not seen in the previous 5-10 min)")    print(f"  junk           {t['junk']:,}  ({t['junk'] / unique:.2%} of unique)")
+    print(f"  unique         {t['unique_new']:,}  (not seen in the previous 5-10 min)")    
+    print(f"  junk           {t['junk']:,}  ({t['junk'] / unique:.2%} of unique)")
     print(f"  flagged        {t['flagged']:,}  ({t['flagged'] / unique:.4%} of unique)")
     print(f"  reviewed       {t['reviewed']:,}  ({t['reviewed'] / unique:.4%} of unique)")
 
