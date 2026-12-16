@@ -41,6 +41,9 @@ def split_words(label: str, brands: dict) -> list[str]:
     return result
 
 def detect(n: Normalized, brands: dict) -> list[Match]:
+    # fast exit: every rule below needs at least one brand in the registrable label
+    if not any(name in n.registrable_label for name in brands):
+        return []
     label = n.registrable_label
     words = split_words(label, brands)
     result = []
