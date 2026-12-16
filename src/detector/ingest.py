@@ -16,6 +16,9 @@ import json
 import sys
 import websockets
 from .pipeline import detect
+import argparse
+from .pipeline import load_brands      # add load_brands to existing pipeline import
+from .store import init_db
 
 @dataclass
 class Sighting:
@@ -322,3 +325,51 @@ async def stream(url: str, minutes: float | None, brands: dict,
         writer.flush()
         stats.flush()
 
+DEFAULT_URL = "ws://127.0.0.1:8080/"   # the lite stream: hostnames + issuer + issue time
+
+
+def main() -> None:
+    """Command line: PYTHONPATH=src python -m detector.ingest --minutes 60 --note "1h trial" """
+    # argparse turns "--minutes 60" into args.minutes == 60.0, and makes --help for free
+    p = argparse.ArgumentParser(description="Watch Certificate Transparency for lookalike domains.")
+    p.add_argument("--minutes", type=float, default=None,
+                   help="stop after this many minutes (default: run until Ctrl+C)")
+    p.add_argument("--url", default=DEFAULT_URL, help="certstream websocket URL")
+    p.add_argument("--db", default="data/detector.db", help="SQLite database file")
+    p.add_argument("--note", default=None, help="saved with the run, e.g. '1h trial'")
+    args = p.parse_args()
+
+    conn = init_db(args.db)
+    run_id = start_run(conn, args.url, args.note)
+    brands = load_brands()                      # read brands.json once, not per hostname
+    recent = RecentSet()
+    writer = Writer(conn, run_id)
+    stats = Stats(conn, run_id)
+    print(f"run {run_id} started; writing to {args.db}", file=sys.stderr)
+
+    started = time.monotonic()
+    try:
+        asyncio.run(stream(args.url, args.minutes, brands, recent, writer, stats))
+    except KeyboardInterrupt:
+        # Ctrl+C: stream()'s finally already saved everything, so this is a clean stop
+        print("stopped early (Ctrl+C)", file=sys.stderr)
+    # Only reached on a clean finish or Ctrl+C. Any other error skips this line,
+    # so ended_at stays NULL: that's how you can tell a crashed run in the database.
+    end_run(conn, run_id)
+    elapsed = time.monotonic() - started
+
+    t = stats.totals
+    unique = t["unique_new"] or 1               # avoid dividing by zero on an empty run
+    # the summary goes to stdout, progress went to stderr
+    print(f"run {run_id}: {elapsed / 60:.1f} min")
+    print(f"  certificates   {t['certs']:,}")
+    print(f"  hostnames      {t['hostnames']:,}  ({t['hostnames'] / elapsed:,.0f}/s)")
+    print(f"  unique         {t['unique_new']:,}  (not seen in the previous 5-10 min)")    print(f"  junk           {t['junk']:,}  ({t['junk'] / unique:.2%} of unique)")
+    print(f"  flagged        {t['flagged']:,}  ({t['flagged'] / unique:.4%} of unique)")
+    print(f"  reviewed       {t['reviewed']:,}  ({t['reviewed'] / unique:.4%} of unique)")
+
+
+# runs main() only when started as a program (python -m detector.ingest),
+# not when a test imports this file
+if __name__ == "__main__":
+    main()
