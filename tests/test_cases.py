@@ -1,7 +1,7 @@
 """Runs every case in tests/cases.json through detect().
 
 Test ids start with the milestone, so you can run one milestone at a time:
-    pytest -k M1      pytest -k M2      pytest -k M3
+    pytest -k M1      pytest -k M2      pytest -k M3        pytest -k M4      pytest -k M5
 """
 
 import json

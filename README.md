@@ -19,6 +19,8 @@ pytest -k normalize   # M1: normalize()
 pytest -k M1          # M1: junk handling end to end
 pytest -k M2          # M2: allowlist, brand + words, subdomain, scoring
 pytest -k M3          # M3: typos, Unicode
+pytest -k M4          # M4: fixes from the brand list review (private suffixes, short brands, brand + phishy word)
+pytest -k M5          # M5: live CT data (brand-owned infrastructure, fast exit edge cases)
 ```
 
 ## Layout
