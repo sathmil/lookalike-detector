@@ -4,8 +4,9 @@ Tests for ingest.py.
 Run: PYTHONPATH=src pytest tests/test_ingest.py -v
 """
 
-from detector.ingest import parse_message, RecentSet
-
+from detector.ingest import parse_message, RecentSet, Sighting, Writer
+from detector.pipeline import detect
+from detector.store import init_db
 
 # A message shaped like the real lite stream (copied from a live peek, trimmed).
 # The timestamps are the real values from that message.
@@ -108,3 +109,61 @@ def test_long_gap_clears_everything():
     clock.t = 700
     assert r.seen("a.com") is False
     assert len(r) == 1                    # only the a.com just added
+
+def _sighting(host):
+    """A Sighting with fixed fake certificate details, for writer tests."""
+    return Sighting(host, False, "2026-12-16T16:52:46+00:00", "2026-12-16T13:41:08+00:00",
+                    "Let's Encrypt", "Sectigo Tiger2027h1")
+
+
+def _count(conn, table):
+    return conn.execute(f"SELECT COUNT(*) FROM {table}").fetchone()[0]
+
+
+def test_writer_stores_flag_with_details():
+    """A flagged host writes one domains row, one results row and one matches row per detector."""
+    conn = init_db(":memory:")
+    w = Writer(conn, run_id=1, clock=FakeClock())
+    assert w.add(_sighting("paypal-login.com"), detect("paypal-login.com")) == "flag"
+    assert w.flush() == 1
+    assert conn.execute("SELECT issuer, run_id FROM domains").fetchone() == ("Let's Encrypt", 1)
+    assert conn.execute("SELECT brand, outcome FROM results").fetchone() == ("paypal", "flag")
+    assert _count(conn, "matches") == 2          # brand_words + typos
+
+
+def test_writer_skips_ignore_and_no_match():
+    """Allowlisted (ignore) and unmatched hosts are never stored."""
+    conn = init_db(":memory:")
+    w = Writer(conn, run_id=1, clock=FakeClock())
+    assert w.add(_sighting("paypal.com"), detect("paypal.com")) is None
+    assert w.add(_sighting("example.com"), detect("example.com")) is None
+    w.flush()
+    assert _count(conn, "domains") == 0
+
+
+def test_writer_returns_review():
+    """A review-only host is stored and reported as "review"."""
+    conn = init_db(":memory:")
+    w = Writer(conn, run_id=1, clock=FakeClock())
+    assert w.add(_sighting("paypal.my-blog.net"), detect("paypal.my-blog.net")) == "review"
+
+
+def test_writer_waits_for_interval():
+    """Nothing is written until `every` seconds pass; then maybe_flush writes the batch."""
+    clock = FakeClock()
+    conn = init_db(":memory:")
+    w = Writer(conn, run_id=1, every=5.0, clock=clock)
+    w.add(_sighting("paypal-login.com"), detect("paypal-login.com"))
+    assert w.maybe_flush() == 0 and _count(conn, "domains") == 0   # too soon
+    clock.t = 5.0
+    assert w.maybe_flush() == 1 and _count(conn, "domains") == 1   # interval reached
+
+
+def test_writer_ignores_repeat_hostname():
+    """The same host written twice (back after the dedupe window) keeps one row per table."""
+    conn = init_db(":memory:")
+    w = Writer(conn, run_id=1, clock=FakeClock())
+    for _ in range(2):
+        w.add(_sighting("paypal-login.com"), detect("paypal-login.com"))
+        w.flush()
+    assert (_count(conn, "domains"), _count(conn, "results"), _count(conn, "matches")) == (1, 1, 2)
