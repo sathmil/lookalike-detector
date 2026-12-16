@@ -4,7 +4,7 @@ Tests for ingest.py.
 Run: PYTHONPATH=src pytest tests/test_ingest.py -v
 """
 
-from detector.ingest import parse_message, RecentSet, Sighting, Writer
+from detector.ingest import parse_message, RecentSet, Sighting, Writer, Stats, start_run, end_run
 from detector.pipeline import detect
 from detector.store import init_db
 
@@ -167,3 +167,41 @@ def test_writer_ignores_repeat_hostname():
         w.add(_sighting("paypal-login.com"), detect("paypal-login.com"))
         w.flush()
     assert (_count(conn, "domains"), _count(conn, "results"), _count(conn, "matches")) == (1, 1, 2)
+
+def test_start_and_end_run():
+    """start_run creates a row and returns its id; end_run fills in ended_at."""
+    conn = init_db(":memory:")
+    run_id = start_run(conn, "ws://127.0.0.1:8080/", note="test")
+    assert run_id == 1
+    assert conn.execute("SELECT ended_at FROM runs WHERE id = 1").fetchone()[0] is None  # still running
+    end_run(conn, run_id)
+    assert conn.execute("SELECT ended_at FROM runs WHERE id = 1").fetchone()[0] is not None
+
+
+def test_stats_writes_deltas_per_interval():
+    """Each row holds only its own interval; SUM over rows equals the run totals."""
+    clock = FakeClock()
+    conn = init_db(":memory:")
+    s = Stats(conn, run_id=1, every=60.0, clock=clock)
+
+    s.add("hostnames", 10); s.add("flagged")
+    assert s.maybe_flush() is False                 # under 60 s: nothing written yet
+    clock.t = 60
+    assert s.maybe_flush() is True                  # first row: 10 hostnames, 1 flagged
+
+    s.add("hostnames", 5)
+    clock.t = 120
+    s.maybe_flush()                                 # second row: only the new 5
+
+    rows = conn.execute("SELECT hostnames, flagged FROM stats ORDER BY rowid").fetchall()
+    assert rows == [(10, 1), (5, 0)]                # deltas, not running totals
+    assert conn.execute("SELECT SUM(hostnames) FROM stats").fetchone()[0] == 15
+    assert s.totals["hostnames"] == 15 and s.counts["hostnames"] == 0   # totals kept, interval reset
+
+
+def test_stats_rejects_unknown_counter():
+    """A typo in a counter name fails loudly instead of counting into nowhere."""
+    import pytest
+    s = Stats(init_db(":memory:"), run_id=1, clock=FakeClock())
+    with pytest.raises(KeyError):
+        s.add("flaged")

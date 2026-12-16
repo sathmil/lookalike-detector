@@ -176,3 +176,69 @@ class Writer:
         self.domains, self.results, self.matches = [], [], []
         self.last_flush = self.clock()
         return n
+
+# the stats columns, in table order; one list so the counter names and the SQL can't drift apart
+COUNTERS = ("certs", "hostnames", "unique_new", "junk", "flagged", "reviewed")
+
+
+def _now_iso() -> str:
+    """Current UTC time as ISO text, the format every time column uses."""
+    return datetime.now(timezone.utc).isoformat(timespec="seconds")
+
+
+def start_run(conn: sqlite3.Connection, stream_url: str, note: str | None = None) -> int:
+    """Create this run's row in `runs` and return its id (1, 2, 3, ...)."""
+    with conn:
+        cur = conn.execute(
+            "INSERT INTO runs (started_at, stream_url, note) VALUES (?, ?, ?)",
+            (_now_iso(), stream_url, note))
+    # lastrowid: the id SQLite just assigned (the AUTOINCREMENT column)
+    return cur.lastrowid
+
+
+def end_run(conn: sqlite3.Connection, run_id: int) -> None:
+    """Stamp the finish time. A run with ended_at NULL crashed or is still running."""
+    with conn:
+        conn.execute("UPDATE runs SET ended_at = ? WHERE id = ?", (_now_iso(), run_id))
+
+
+class Stats:
+    """Counts what the run sees; writes one row of deltas to `stats` every `every` seconds.
+
+    Deltas, not running totals: each row is just its own interval, so SUM() over a run
+    gives the totals, and a crash never leaves a wrong number behind.
+    """
+
+    def __init__(self, conn: sqlite3.Connection, run_id: int, every: float = 60.0, clock=time.monotonic):
+        self.conn = conn
+        self.run_id = run_id
+        self.every = every                          # seconds per stats row (60 = one per minute)
+        self.clock = clock
+        self.last_flush = clock()
+        self.counts = dict.fromkeys(COUNTERS, 0)    # current interval only; reset after each row
+        self.totals = dict.fromkeys(COUNTERS, 0)    # whole run, for the summary printed at the end
+
+    def add(self, name: str, n: int = 1) -> None:
+        """Bump one counter. A misspelled name raises KeyError instead of silently making a new counter."""
+        self.counts[name] += n
+
+    def maybe_flush(self) -> bool:
+        """Called on every message by the loop; writes a row once `every` seconds have passed."""
+        if self.clock() - self.last_flush >= self.every:
+            self.flush()
+            return True
+        return False
+
+    def flush(self) -> None:
+        """Write the current interval as one row, add it to the totals, reset the interval."""
+        # `at` is wall-clock time (for humans and charts); the interval timing above uses
+        # the monotonic clock, which can't jump when the Mac adjusts its clock
+        row = (self.run_id, _now_iso(), *(self.counts[k] for k in COUNTERS))
+        with self.conn:
+            self.conn.execute(
+                f"INSERT INTO stats (run_id, at, {', '.join(COUNTERS)})"
+                f" VALUES ({', '.join('?' * (len(COUNTERS) + 2))})", row)
+        for k in COUNTERS:
+            self.totals[k] += self.counts[k]
+            self.counts[k] = 0
+        self.last_flush = self.clock()
