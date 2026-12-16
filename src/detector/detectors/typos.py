@@ -11,6 +11,7 @@ from ..types import Match, Normalized
 
 STRONG = 0.2
 WEAK = 0.34
+MIN_LEN = 5
 
 def _candidates(label: str) -> list[tuple[str, bool]]:
     # pieces of the label that might be a misspelled brand, bool true when there was a phishy word
@@ -28,6 +29,8 @@ def detect(n: Normalized, brands: dict) -> list[Match]:
     result = []
     for name in brands:
         best = None
+        if len(name) < MIN_LEN:
+            continue
         for text, had_phishy in _candidates(n.registrable_label):
             dist = OSA.distance(name, text)
             if dist == 0:
