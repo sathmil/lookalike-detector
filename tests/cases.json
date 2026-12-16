@@ -25,11 +25,13 @@
     {"id": 22, "input": "com",                            "brands": [],                   "detector": null,          "expected": "junk",   "milestone": "M1"},
     {"id": 23, "input": "192.0.2.1",                      "brands": [],                   "detector": null,          "expected": "junk",   "milestone": "M1"},
     {"id": 24, "input": "paypasecure.com",                "brands": ["paypal"],           "detector": "typos",       "expected": "flag",   "milestone": "M3"},
-    {"id": 25, "input": "google.de",          "brands": ["google"],   "detector": "brand_words", "expected": "review", "milestone": "M4"},
-    {"id": 26, "input": "paypal.github.io",   "brands": ["paypal"],   "detector": "brand_words", "expected": "flag",   "milestone": "M4"},
-    {"id": 27, "input": "dhs.com",            "brands": ["dhl"],      "detector": "typos",       "expected": "ignore", "milestone": "M4"},
-    {"id": 28, "input": "coinbaselogin.com",  "brands": ["coinbase"], "detector": "brand_words", "expected": "flag",   "milestone": "M4"},
-    {"id": 29, "input": "securecoinbase.com", "brands": ["coinbase"], "detector": "brand_words", "expected": "flag",   "milestone": "M4"},
-    {"id": 30, "input": "instagramhelp.com",  "brands": ["instagram"],"detector": "brand_words", "expected": "flag",   "milestone": "M4"}
+    {"id": 25, "input": "google.de",                      "brands": ["google"],           "detector": "brand_words", "expected": "review", "milestone": "M4"},
+    {"id": 26, "input": "paypal.github.io",               "brands": ["paypal"],           "detector": "brand_words", "expected": "flag",   "milestone": "M4"},
+    {"id": 27, "input": "dhs.com",                        "brands": ["dhl"],              "detector": "typos",       "expected": "ignore", "milestone": "M4"},
+    {"id": 28, "input": "coinbaselogin.com",              "brands": ["coinbase"],         "detector": "brand_words", "expected": "flag",   "milestone": "M4"},
+    {"id": 29, "input": "securecoinbase.com",             "brands": ["coinbase"],         "detector": "brand_words", "expected": "flag",   "milestone": "M4"},
+    {"id": 30, "input": "instagramhelp.com",              "brands": ["instagram"],        "detector": "brand_words", "expected": "flag",   "milestone": "M4"},
+    {"id": 31, "input": "memorydb.eu-west-1.amazonaws.com", "brands": ["amazon"],        "detector": "allowlist",   "expected": "ignore", "milestone": "M5"},
+    {"id": 32, "input": "outlook.com.secure-verify.xyz",  "brands": ["microsoft"],        "detector": "subdomain",   "expected": "flag",   "milestone": "M5"}
   ]
 }

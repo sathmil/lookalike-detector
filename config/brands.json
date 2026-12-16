@@ -5,7 +5,7 @@
     "linkedin":      {"official": ["linkedin.com"]},
     "google":        {"official": ["google.com"]},
     "apple":         {"official": ["apple.com", "icloud.com"]},
-    "amazon":        {"official": ["amazon.com"]},
+    "amazon":        {"official": ["amazon.com", "amazonaws.com", "amazonaws.com.cn", "amazonaws.eu"]},
     "adobe":         {"official": ["adobe.com"]},
     "facebook":      {"official": ["facebook.com"]},
     "whatsapp":      {"official": ["whatsapp.com"]},
