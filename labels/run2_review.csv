@@ -1,54 +1,54 @@
 hostname,brands,label,rule,evidence_url,notes
-rk-company-9875.chatgpt-team.site,chatgpt,,,,TODO: NS bowen.ns.cloudflare.com.; VT not checked
-auto-s1409095m2-pbi-kv-httpszonecd.zcd.w.api.fabric.microsoft-int.com,microsoft,,,,TODO: NS ns1-04.azure-dns.com.; VT not checked
-auto-s1409108mi7-pbi-kv-httpszone19.z19.w.api.fabric.microsoft-int.com,microsoft,,,,TODO: NS ns1-04.azure-dns.com.; VT not checked
+rk-company-9875.chatgpt-team.site,chatgpt,uncertain,U1,,No official OpenAI documentation listing chatgpt-team.site found; ownership unverified
+auto-s1409095m2-pbi-kv-httpszonecd.zcd.w.api.fabric.microsoft-int.com,microsoft,legitimate,L1,,"7,536 certs in run 2 issued by Microsoft Corporation CA"
+auto-s1409108mi7-pbi-kv-httpszone19.z19.w.api.fabric.microsoft-int.com,microsoft,legitimate,L1,,"7,536 certs in run 2 issued by Microsoft Corporation CA"
 bing-mctool.cluster-local.microsoft-falcon.net,microsoft,legitimate,L1,https://lookup.icann.org/en/lookup?name=microsoft-falcon.net,AUTO: whois registrant 'Microsoft Corporation'
-snug-goose-8954.chatgpt.site,google,,,,TODO: hosting platform chatgpt.site; VT not checked
-netflixcrypto.netcrypto.team,netflix,,,,"TODO: GONE: NXDOMAIN now, but it existed when the certificate was issued (expired, deleted or taken down?): check crt.sh and VT history; VT not checked"
-atlus-2085.chatgpt-team.site,chatgpt,,,,TODO: NS bowen.ns.cloudflare.com.; VT not checked
-hamphrey-msa-3300.chatgpt-team.site,chatgpt,,,,TODO: NS bowen.ns.cloudflare.com.; VT not checked
-tart-root-7184.chatgpt-team.site,chatgpt,,,,TODO: NS bowen.ns.cloudflare.com.; VT not checked
-www.whatsapp.grupostelegrama.website,whatsapp,,,,TODO: NS ns8910.banahosting.com.; VT not checked
-doxbox.io,dropbox,,,,TODO: NS ivy.ns.cloudflare.com.; VT not checked
-5bw34f4oku2uep0xwyg78t.mq.eusc-de-east-1.on.amazonwebservices.eu,amazon,,,,TODO: NS ns-1520.awsdns-eusc-62.nl.; VT not checked
-gro-repu-9652.chatgpt-team.site,chatgpt,,,,TODO: NS bowen.ns.cloudflare.com.; VT not checked
-www.ubstagram.com,instagram,,,,TODO: NS mid8.ns1.sslparking.com.; registrant c/o whoisproxy.com; VT not checked
-chswi-tun.apigw.myfamily.benefits.amazon.dev,amazon,,,,TODO: NS ns-101.awsdns-12.com.; VT not checked
-ventanas-rom-4447.chatgpt-team.site,chatgpt,,,,TODO: NS bowen.ns.cloudflare.com.; VT not checked
-auto-s1409107mza9-pbi-kv-httpszone14.z14.w.api.fabric.microsoft-int.com,microsoft,,,,TODO: NS ns1-04.azure-dns.com.; VT not checked
-wyldwolf-gam-7200.chatgpt-team.site,chatgpt,,,,TODO: NS bowen.ns.cloudflare.com.; VT not checked
+snug-goose-8954.chatgpt.site,google,legitimate,L2,https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites,Auto-generated word-word-number app name on ChatGPT Sites; goose explains Google-like match
+netflixcrypto.netcrypto.team,netflix,malicious,M2,https://transparencyreport.google.com/safe-browsing/search?url=netflixcrypto.netcrypto.team,NXDOMAIN per supplied data; Google Safe Browsing reports unsafe content for exact hostname
+atlus-2085.chatgpt-team.site,chatgpt,uncertain,U1,,No official OpenAI documentation listing chatgpt-team.site found; ownership unverified
+hamphrey-msa-3300.chatgpt-team.site,chatgpt,uncertain,U1,,No official OpenAI documentation listing chatgpt-team.site found; ownership unverified
+tart-root-7184.chatgpt-team.site,chatgpt,uncertain,U1,,No official OpenAI documentation listing chatgpt-team.site found; ownership unverified
+www.whatsapp.grupostelegrama.website,whatsapp,uncertain,U1,,"WhatsApp label under a Telegram-groups name; no embedded whatsapp.com, listed action word or verified directory"
+doxbox.io,dropbox,legitimate,L2,https://www.linkedin.com/company/doxboxinvoices,Doxbox is a separate financial document-management firm whose LinkedIn lists doxbox.io
+5bw34f4oku2uep0xwyg78t.mq.eusc-de-east-1.on.amazonwebservices.eu,amazon,legitimate,L1,https://docs.aws.eu/esc/latest/userguide/cognito.html,AWS European Sovereign Cloud docs list on.amazonwebservices.eu regional service endpoints
+gro-repu-9652.chatgpt-team.site,chatgpt,uncertain,U1,,No official OpenAI documentation listing chatgpt-team.site found; ownership unverified
+www.ubstagram.com,instagram,uncertain,U1,,ubstagram resembles Instagram; parking nameserver but no matching public urlscan screenshot in last 30 days
+chswi-tun.apigw.myfamily.benefits.amazon.dev,amazon,legitimate,L1,https://docs.aws.amazon.com/us_en/waf/latest/developerguide/aws-managed-rule-groups-bot-directory.html,Amazon-owned amazon.dev is listed in AWS documentation for an Amazon service
+ventanas-rom-4447.chatgpt-team.site,chatgpt,uncertain,U1,,No official OpenAI documentation listing chatgpt-team.site found; ownership unverified
+auto-s1409107mza9-pbi-kv-httpszone14.z14.w.api.fabric.microsoft-int.com,microsoft,legitimate,L1,,"7,536 certs in run 2 issued by Microsoft Corporation CA"
+wyldwolf-gam-7200.chatgpt-team.site,chatgpt,uncertain,U1,,No official OpenAI documentation listing chatgpt-team.site found; ownership unverified
 emrc-025066260158-us-east-1-99.uat.aws.jpmchase.net,chase,legitimate,L1,https://lookup.icann.org/en/lookup?name=jpmchase.net,"AUTO: whois registrant 'JPMorgan Chase Bank, National Association'"
 xn--instaga-2id0i.ph,instagram,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
-workspace-162376.chatgpt-team.site,chatgpt,,,,TODO: NS bowen.ns.cloudflare.com.; VT not checked
-auto-s1409106mzi3-pbi-kv-httpszone9e.z9e.w.api.fabric.microsoft-int.com,microsoft,,,,TODO: NS ns1-04.azure-dns.com.; VT not checked
+workspace-162376.chatgpt-team.site,chatgpt,uncertain,U1,,No official OpenAI documentation listing chatgpt-team.site found; ownership unverified
+auto-s1409106mzi3-pbi-kv-httpszone9e.z9e.w.api.fabric.microsoft-int.com,microsoft,legitimate,L1,,"7,536 certs in run 2 issued by Microsoft Corporation CA"
 emrc-1-025066260158-us-east-1-2.uat.aws.jpmchase.net,chase,legitimate,L1,https://lookup.icann.org/en/lookup?name=jpmchase.net,"AUTO: whois registrant 'JPMorgan Chase Bank, National Association'"
-auto-s1409098mi3-pbi-kv-httpszoneb6.zb6.w.api.fabric.microsoft-int.com,microsoft,,,,TODO: NS ns1-04.azure-dns.com.; VT not checked
-auto-s1409095m2-pbi-kv-httpszone8c.z8c.w.api.fabric.microsoft-int.com,microsoft,,,,TODO: NS ns1-04.azure-dns.com.; VT not checked
-pers-nliches-2168.chatgpt-team.site,chatgpt,,,,TODO: NS bowen.ns.cloudflare.com.; VT not checked
-www.dosign.ch,docusign,,,,TODO: NS ch.pro.io.; VT not checked
-te-f308376562fb4aae8b.ecs.cn-north-1.on.amazonwebservices.com.cn,amazon,,,,TODO: NS ns-1302.awsdns-cn-17.net.; VT not checked
-auto-s1409088ma3-pbi-kv-httpszone71.z71.w.api.fabric.microsoft-int.com,microsoft,,,,TODO: NS ns1-04.azure-dns.com.; VT not checked
-mark-white-2259.chatgpt-team.site,chatgpt,,,,TODO: NS bowen.ns.cloudflare.com.; VT not checked
-shef-fiery-k-1193.chatgpt-team.site,chatgpt,,,,TODO: NS bowen.ns.cloudflare.com.; VT not checked
+auto-s1409098mi3-pbi-kv-httpszoneb6.zb6.w.api.fabric.microsoft-int.com,microsoft,legitimate,L1,,"7,536 certs in run 2 issued by Microsoft Corporation CA"
+auto-s1409095m2-pbi-kv-httpszone8c.z8c.w.api.fabric.microsoft-int.com,microsoft,legitimate,L1,,"7,536 certs in run 2 issued by Microsoft Corporation CA"
+pers-nliches-2168.chatgpt-team.site,chatgpt,uncertain,U1,,No official OpenAI documentation listing chatgpt-team.site found; ownership unverified
+www.dosign.ch,docusign,legitimate,L2,,Indexed Swiss electronic-signature service DoSign; distinct product from DocuSign
+te-f308376562fb4aae8b.ecs.cn-north-1.on.amazonwebservices.com.cn,amazon,legitimate,L1,https://docs.amazonaws.cn/en_us/eks/latest/userguide/cluster-endpoint.html,AWS China official endpoint documentation lists amazonwebservices.com.cn
+auto-s1409088ma3-pbi-kv-httpszone71.z71.w.api.fabric.microsoft-int.com,microsoft,legitimate,L1,,"7,536 certs in run 2 issued by Microsoft Corporation CA"
+mark-white-2259.chatgpt-team.site,chatgpt,uncertain,U1,,No official OpenAI documentation listing chatgpt-team.site found; ownership unverified
+shef-fiery-k-1193.chatgpt-team.site,chatgpt,uncertain,U1,,No official OpenAI documentation listing chatgpt-team.site found; ownership unverified
 facebook-security-password-reset-im.ph,facebook,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
-dhlbyron.mttaborpreschool.org,dhl,,,,TODO: NS launch1.spaceship.net.; VT not checked
+dhlbyron.mttaborpreschool.org,dhl,uncertain,U1,https://www.career.com/company/Mt-Tabor-Preschool/jobs?cid=g202305091948259991656,"Mt. Tabor Preschool is a real domain, but the dhlbyron subdomain purpose is not established"
 emrc-025066257037-us-east-1-91.test.aws.jpmchase.net,chase,legitimate,L1,https://lookup.icann.org/en/lookup?name=jpmchase.net,"AUTO: whois registrant 'JPMorgan Chase Bank, National Association'"
-witty-dace-2017.chatgpt-team.site,chatgpt,,,,TODO: NS bowen.ns.cloudflare.com.; VT not checked
-auto-s1409092mza8-pbi-kv-httpszone37.z37.w.api.fabric.microsoft-int.com,microsoft,,,,TODO: NS ns1-04.azure-dns.com.; VT not checked
-auto-s1409049ma8-pbi-kv-httpszoneb5.zb5.w.api.fabric.microsoft-int.com,microsoft,,,,TODO: NS ns1-04.azure-dns.com.; VT not checked
-auto-s1120980vzi9-pbi-kv-httpszone97.z97.w.api.fabric.microsoft-int.com,microsoft,,,,TODO: NS ns1-04.azure-dns.com.; VT not checked
+witty-dace-2017.chatgpt-team.site,chatgpt,uncertain,U1,,No official OpenAI documentation listing chatgpt-team.site found; ownership unverified
+auto-s1409092mza8-pbi-kv-httpszone37.z37.w.api.fabric.microsoft-int.com,microsoft,legitimate,L1,,"7,536 certs in run 2 issued by Microsoft Corporation CA"
+auto-s1409049ma8-pbi-kv-httpszoneb5.zb5.w.api.fabric.microsoft-int.com,microsoft,legitimate,L1,,"7,536 certs in run 2 issued by Microsoft Corporation CA"
+auto-s1120980vzi9-pbi-kv-httpszone97.z97.w.api.fabric.microsoft-int.com,microsoft,legitimate,L1,,"7,536 certs in run 2 issued by Microsoft Corporation CA"
 mai-dfw-prod.ingress.neu.microsoft-falcon.net,microsoft,legitimate,L1,https://lookup.icann.org/en/lookup?name=microsoft-falcon.net,AUTO: whois registrant 'Microsoft Corporation'
-auto-s1409049ma8-pbi-kv-httpszone14.z14.w.api.fabric.microsoft-int.com,microsoft,,,,TODO: NS ns1-04.azure-dns.com.; VT not checked
-auto-s1408946mpf4-pbi-kv-httpszone14.z14.w.api.fabric.microsoft-int.com,microsoft,,,,TODO: NS ns1-04.azure-dns.com.; VT not checked
-espacio-de-t-6046.chatgpt-team.site,chatgpt,,,,TODO: NS bowen.ns.cloudflare.com.; VT not checked
+auto-s1409049ma8-pbi-kv-httpszone14.z14.w.api.fabric.microsoft-int.com,microsoft,legitimate,L1,,"7,536 certs in run 2 issued by Microsoft Corporation CA"
+auto-s1408946mpf4-pbi-kv-httpszone14.z14.w.api.fabric.microsoft-int.com,microsoft,legitimate,L1,,"7,536 certs in run 2 issued by Microsoft Corporation CA"
+espacio-de-t-6046.chatgpt-team.site,chatgpt,uncertain,U1,,No official OpenAI documentation listing chatgpt-team.site found; ownership unverified
 amazing-philippine-theater.ph,amazon,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
-auto-s1396682m3-pbi-kv-httpszonecc.zcc.w.api.fabric.microsoft-int.com,microsoft,,,,TODO: NS ns1-04.azure-dns.com.; VT not checked
-5n32gmvvj773ljuj.mq-gamma.cn-north-1.on.amazonwebservices.com.cn,amazon,,,,TODO: NS ns-1302.awsdns-cn-17.net.; VT not checked
+auto-s1396682m3-pbi-kv-httpszonecc.zcc.w.api.fabric.microsoft-int.com,microsoft,legitimate,L1,,"7,536 certs in run 2 issued by Microsoft Corporation CA"
+5n32gmvvj773ljuj.mq-gamma.cn-north-1.on.amazonwebservices.com.cn,amazon,legitimate,L1,https://docs.amazonaws.cn/en_us/eks/latest/userguide/cluster-endpoint.html,AWS China official endpoint documentation lists amazonwebservices.com.cn
 emrc-1-025066260158-us-east-1-47.uat.aws.jpmchase.net,chase,legitimate,L1,https://lookup.icann.org/en/lookup?name=jpmchase.net,"AUTO: whois registrant 'JPMorgan Chase Bank, National Association'"
-auto-s1409081mpf5-pbi-kv-httpszone36.z36.w.api.fabric.microsoft-int.com,microsoft,,,,TODO: NS ns1-04.azure-dns.com.; VT not checked
-auto-s1409081mpf5-pbi-kv-httpszone4f.z4f.w.api.fabric.microsoft-int.com,microsoft,,,,TODO: NS ns1-04.azure-dns.com.; VT not checked
+auto-s1409081mpf5-pbi-kv-httpszone36.z36.w.api.fabric.microsoft-int.com,microsoft,legitimate,L1,,"7,536 certs in run 2 issued by Microsoft Corporation CA"
+auto-s1409081mpf5-pbi-kv-httpszone4f.z4f.w.api.fabric.microsoft-int.com,microsoft,legitimate,L1,,"7,536 certs in run 2 issued by Microsoft Corporation CA"
 facebook-pageview-auth10.ph,facebook,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
-zd0.userdatafunctions.fabric.microsoft-int.com,microsoft,,,,TODO: NS ns1-04.azure-dns.com.; VT not checked
+zd0.userdatafunctions.fabric.microsoft-int.com,microsoft,legitimate,L1,,"7,536 certs in run 2 issued by Microsoft Corporation CA"
 no1p9xsflrnxi18hmlne88jmnewyn8sr.us-east-2.amazongamelift.com,amazon,,,,
 chasecaiduo.chatgpt.site,chase,,,,
 webxt-llm-qna.clusterset-local.microsoft-falcon.net,microsoft,,,,

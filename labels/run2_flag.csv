@@ -1,201 +1,201 @@
 hostname,brands,label,rule,evidence_url,notes
-ample-toast-8931.chatgpt.site,apple,,,,TODO: hosting platform chatgpt.site; VT not checked
-mail.me.xgoogle.click,google,,,,TODO: NS liv.ns.cloudflare.com.; VT not checked
+ample-toast-8931.chatgpt.site,apple,legitimate,L2,https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites,Auto-generated word-word-number app name on ChatGPT Sites; ample is 1 edit from apple
+mail.me.xgoogle.click,google,uncertain,U1,,"xgoogle is a one-character addition to google; mail subdomain, no listed action word or independent business found"
 embroiderymasterz.com.aufacebookloginapp-update1.com.ph,facebook,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.com.ph (162.4.84.242)
 www.apply-uat-s41s.ph,apple,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
-openam-gwcadhcsphm-usw1-uat3.id.forgerock.io,openai,,,,TODO: hosting platform id.forgerock.io; VT not checked
-officeapps.live.com.office.testcasb.manu1.myshn.net,microsoft,,,,TODO: SUGGEST I2 (official domain inside someone else's); check L2 first; NS edns2.ultradns.biz.; VT not checked
-pop.adoba.com.tr,adobe,,,,TODO: NS ns1.adensacak.com.; VT not checked
+openam-gwcadhcsphm-usw1-uat3.id.forgerock.io,openai,legitimate,L2,https://docs.pingidentity.com/pingoneaic/realms/custom-domains.html,ForgeRock/Ping Identity Cloud OpenAM tenant; openam is 1 edit from openai
+officeapps.live.com.office.testcasb.manu1.myshn.net,microsoft,legitimate,L2,https://success.skyhighsecurity.com/Skyhigh_CASB/06_Skyhigh_CASB_Sanctioned_Applications/01_Skyhigh_CASB_Native_Sanctioned_Apps/Skyhigh_CASB_for_Office_365/Reverse_Proxy_for_Office_365_via_Azure_AD,Skyhigh CASB documented Office 365 reverse-proxy suffix; embedded Microsoft URL is expected
+pop.adoba.com.tr,adobe,legitimate,L2,https://worldfood-istanbul.com/mediafile/3389/486/WFI_2025_KATALOG_sml.pdf#page=118,Adoba import/export business; trade-show catalog lists its email on adoba.com.tr
 www.facebooklogin-business.com.ph,facebook,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.com.ph (162.4.84.242)
-www.yaahoo.ca,yahoo,,,,TODO: NS parking1.whc.ca.; VT not checked
+www.yaahoo.ca,yahoo,uncertain,U1,,yaahoo is a 1-edit Yahoo variant; parking nameservers but no matching public urlscan screenshot in last 30 days
 www.4321comfacebooksupportnumberclientcarecareadvisors.ph,facebook,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
-mtls.openam-mut-9ef396e4d5.forgeblocks.com,openai,,,,TODO: hosting platform forgeblocks.com; VT not checked
+mtls.openam-mut-9ef396e4d5.forgeblocks.com,openai,legitimate,L2,https://cdn-docs.pingidentity.com/archive/pdf/sdks/latest/sdks.pdf#page=159,ForgeRock/Ping Identity Cloud OpenAM tenant; openam is 1 edit from openai
 www.microsoftcustomersupportteamliveservice.ph,microsoft,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
-mp-dnsp-cfd-1.case.edu,chase,,,,TODO: NS ns.CWRU.edu.; VT not checked
-chasse-landes.com,chase,,,,TODO: NS ns4.wixdns.net.; VT not checked
-paypah.cards,paypal,,,,TODO: NS ns21.domaincontrol.com.; VT not checked
+mp-dnsp-cfd-1.case.edu,chase,legitimate,L2,https://www.whois.com/whois/case.edu,Case Western Reserve University domain; supplied CWRU nameserver corroborates
+chasse-landes.com,chase,legitimate,L2,https://www.landes.gouv.fr/actions-de-letat/eau-environnement-risques-naturels-et-technologiques/chasse-et-milieux-naturels/chasse,chasse means hunting in French; Landes is a French department with hunting activity
+paypah.cards,paypal,uncertain,U1,,paypah is 1 edit from paypal; no listed action word or business connected to this domain found
 facebook-login-no-logino-com.ph,facebook,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
-ample-olive-5615.chatgpt.site,apple,,,,TODO: hosting platform chatgpt.site; VT not checked
-openam-upg-mut-535ada0967.forgeblocks.com,openai,,,,TODO: hosting platform forgeblocks.com; VT not checked
-www.www.www.bill-account-netflix-dashboard.82-146-35-087.cpanel.site,netflix,,,,TODO: hosting platform cpanel.site; SUGGEST I1 (netflix + account); check L2 first; VT not checked
-ssop-aws-1.case.edu,chase,,,,TODO: NS ns.CWRU.edu.; VT not checked
-ample-ideas.com,apple,,,,TODO: NS ns4.wixdns.net.; registrant AMPLE IDEAS CC; VT not checked
+ample-olive-5615.chatgpt.site,apple,legitimate,L2,https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites,Auto-generated word-word-number app name on ChatGPT Sites; ample is 1 edit from apple
+openam-upg-mut-535ada0967.forgeblocks.com,openai,legitimate,L2,https://cdn-docs.pingidentity.com/archive/pdf/sdks/latest/sdks.pdf#page=159,ForgeRock/Ping Identity Cloud OpenAM tenant; openam is 1 edit from openai
+www.www.www.bill-account-netflix-dashboard.82-146-35-087.cpanel.site,netflix,impersonation,I1,,Netflix + account on shared cPanel host; Safe Browsing: no unsafe content found; no matching public urlscan results in last 30 days
+ssop-aws-1.case.edu,chase,legitimate,L2,https://www.whois.com/whois/case.edu,Case Western Reserve University domain; supplied CWRU nameserver corroborates
+ample-ideas.com,apple,legitimate,L2,https://www.linkedin.com/company/ampleideas,Ample Ideas consulting firm; supplied registrant AMPLE IDEAS CC matches business listing
 microsoftcustomersupportemail.ph,microsoft,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
-mtls.openam-upg-imm-cfa86af399.forgeblocks.com,openai,,,,TODO: hosting platform forgeblocks.com; VT not checked
+mtls.openam-upg-imm-cfa86af399.forgeblocks.com,openai,legitimate,L2,https://cdn-docs.pingidentity.com/archive/pdf/sdks/latest/sdks.pdf#page=159,ForgeRock/Ping Identity Cloud OpenAM tenant; openam is 1 edit from openai
 www.microsoftcustomersupportteamliveteaminfo.ph,microsoft,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
 facebooklogincommunication-ato.ph,facebook,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
 www.facebook--status-account-actnc.ph,facebook,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
-openam-mut-5a1fb73f55.forgeblocks.com,openai,,,,TODO: hosting platform forgeblocks.com; VT not checked
-labmatrixd.sre.case.edu,chase,,,,TODO: NS ns.CWRU.edu.; VT not checked
-www.40zz00uswxglqrac.stericycle.amazon-signin-update-payment-secure-billing-mainapp.82-146-35-087.cpanel.site,amazon,,,,"TODO: hosting platform cpanel.site; SUGGEST I1 (amazon + secure, billing, update); check L2 first; VT not checked"
+openam-mut-5a1fb73f55.forgeblocks.com,openai,legitimate,L2,https://cdn-docs.pingidentity.com/archive/pdf/sdks/latest/sdks.pdf#page=159,ForgeRock/Ping Identity Cloud OpenAM tenant; openam is 1 edit from openai
+labmatrixd.sre.case.edu,chase,legitimate,L2,https://www.whois.com/whois/case.edu,Case Western Reserve University domain; supplied CWRU nameserver corroborates
+www.40zz00uswxglqrac.stericycle.amazon-signin-update-payment-secure-billing-mainapp.82-146-35-087.cpanel.site,amazon,impersonation,I1,,"Amazon + signin, update, secure and billing on shared cPanel host; Safe Browsing: no unsafe content found; no matching public urlscan results in last 30 days"
 www.xn--mcosoft-old0460b.ph,microsoft,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
 facebooklogincommunication-toc.ph,facebook,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
-ample-bison-7742.chatgpt.site,apple,,,,TODO: hosting platform chatgpt.site; VT not checked
-scaleslive.com.mcas.ms,microsoft,,,,TODO: SUGGEST I2 (official domain inside someone else's); check L2 first; NS ns1-09.azure-dns.com.; VT not checked
-secure056-chase.ink,chase,,,,TODO: SUGGEST I1 (chase + secure); check L2 first; NS darwin.ns.cloudflare.com.; VT not checked
+ample-bison-7742.chatgpt.site,apple,legitimate,L2,https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites,Auto-generated word-word-number app name on ChatGPT Sites; ample is 1 edit from apple
+scaleslive.com.mcas.ms,microsoft,legitimate,L1,https://learn.microsoft.com/en-us/defender-cloud-apps/troubleshooting-proxy-url,Microsoft Defender for Cloud Apps owns and documents the mcas.ms proxy suffix
+secure056-chase.ink,chase,malicious,M2,https://transparencyreport.google.com/safe-browsing/search?url=secure056-chase.ink,Chase + secure; Safe Browsing reports unsafe content
 www.ffsandusr0es-ahoo.ph,yahoo,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
-m.facebook.com.mcas-df.ms,facebook,,,,TODO: SUGGEST I2 (official domain inside someone else's); check L2 first; NS ns1-07.azure-dns.com.; VT not checked
-openam-mut-7c1f6cc4c5.forgeblocks.com,openai,,,,TODO: hosting platform forgeblocks.com; VT not checked
+m.facebook.com.mcas-df.ms,facebook,legitimate,L2,https://canon.whisper.security/host/mcas-df.ms,Microsoft Defender cloud-app proxy variant; m.facebook.com is the proxied hostname
+openam-mut-7c1f6cc4c5.forgeblocks.com,openai,legitimate,L2,https://cdn-docs.pingidentity.com/archive/pdf/sdks/latest/sdks.pdf#page=159,ForgeRock/Ping Identity Cloud OpenAM tenant; openam is 1 edit from openai
 mail.facebooksupportnumberclientadvisorinfocontact.ph,facebook,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
-car-case.de,chase,,,,TODO: NS dns1.hz-net.de.; VT not checked
+car-case.de,chase,legitimate,L2,https://dictionary.cambridge.org/dictionary/english/case,car-case uses ordinary words for a car-related case or enclosure; no Chase branding in name
 www.helpuspsahelpline.ph,usps,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
-openam-upg-mut-c02a712a0f.forgeblocks.com,openai,,,,TODO: hosting platform forgeblocks.com; VT not checked
+openam-upg-mut-c02a712a0f.forgeblocks.com,openai,legitimate,L2,https://cdn-docs.pingidentity.com/archive/pdf/sdks/latest/sdks.pdf#page=159,ForgeRock/Ping Identity Cloud OpenAM tenant; openam is 1 edit from openai
 facebooksupportnumberclientadvisorteamrepinfo.ph,facebook,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
-cache.netflix.com.msa.comnirezz.my.id,netflix,,,,TODO: SUGGEST I2 (official domain inside someone else's); check L2 first; NS bethany.ns.cloudflare.com.; VT not checked
-case.nu,chase,,,,TODO: NS ns1.nameshift.com.; VT not checked
-mail.manage-netflixaccount-payment-us.20-121-188-173.cpanel.site,netflix,,,,TODO: hosting platform cpanel.site; SUGGEST I1 (netflix + account); check L2 first; VT not checked
-mta-ggld-cfd-1.case.edu,chase,,,,TODO: NS ns.CWRU.edu.; VT not checked
-dobe-art-studio.com,adobe,,,,TODO: NS grace.ns.cloudflare.com.; VT not checked
-openam-dr-fc5b25bea4.forgeblocks.com,openai,,,,TODO: hosting platform forgeblocks.com; VT not checked
-us-east-2.threat-mitigation.aws.amazon.com.admin-mcas-df.ms,amazon,,,,TODO: SUGGEST I2 (official domain inside someone else's); check L2 first; NS ns1-02.azure-dns.com.; VT not checked
-www.poogle-play.space,google,,,,TODO: NS ns1.lander.d.parity.domains.; VT not checked
-www.check-appel.de,apple,,,,TODO: NS dns01-tld.t-online.de.; VT not checked
-whatsappn.win,whatsapp,,,,TODO: NS adel.ns.cloudflare.com.; VT not checked
-openam-mr-535ada0967.forgeblocks.com,openai,,,,TODO: hosting platform forgeblocks.com; VT not checked
+cache.netflix.com.msa.comnirezz.my.id,netflix,legitimate,L2,https://ktpsakti.com/bug-xl-terbaru-yang-masih-aktif-dan-cara-menggunakannya/,Documented cache.netflix.com VPN bug-host naming pattern; exact operator not independently verified
+case.nu,chase,legitimate,L2,https://nordic-issuing.se/wp-content/uploads/Case_Memorandum-Final.pdf#page=45,Case Asset Management; investment memorandum lists case.nu among its domain names
+mail.manage-netflixaccount-payment-us.20-121-188-173.cpanel.site,netflix,impersonation,I1,,Netflix + account on shared cPanel host; Safe Browsing: no available data; no matching public urlscan results in last 30 days
+mta-ggld-cfd-1.case.edu,chase,legitimate,L2,https://www.whois.com/whois/case.edu,Case Western Reserve University domain; supplied CWRU nameserver corroborates
+dobe-art-studio.com,adobe,legitimate,L2,https://trends.builtwith.com/websitelist/Canvoo/primary-business/home-decor,Dobe Art Studio is a real visual-art studio; exact domain listed under home decor
+openam-dr-fc5b25bea4.forgeblocks.com,openai,legitimate,L2,https://cdn-docs.pingidentity.com/archive/pdf/sdks/latest/sdks.pdf#page=159,ForgeRock/Ping Identity Cloud OpenAM tenant; openam is 1 edit from openai
+us-east-2.threat-mitigation.aws.amazon.com.admin-mcas-df.ms,amazon,legitimate,L2,https://canon.whisper.security/host/admin-mcas-df.ms,Microsoft Defender cloud-app proxy variant; aws.amazon.com is the proxied hostname
+www.poogle-play.space,google,uncertain,U1,,poogle resembles google and play is not a listed action word; parking DNS but no matching public screenshot in last 30 days
+www.check-appel.de,apple,legitimate,L2,https://www.check-analyse.de/checkwerkstatt/sonstige/PDFs/07-10-14a_CHECK_NPL_Investor_ergaenzende_Fragen.pdf#page=1,Appel is a surname; CHECK business documents use check-appel contact name and supplied DNS is T-Online
+whatsappn.win,whatsapp,uncertain,U1,,whatsappn is a 1-edit WhatsApp variant with no listed action word or unrelated explanation confirmed
+openam-mr-535ada0967.forgeblocks.com,openai,legitimate,L2,https://cdn-docs.pingidentity.com/archive/pdf/sdks/latest/sdks.pdf#page=159,ForgeRock/Ping Identity Cloud OpenAM tenant; openam is 1 edit from openai
 www.betty-barclay-belt-lock-pick-clamp-case-kits.ph,chase,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
-live.com.office.testcasb.manu1.myshn.net,microsoft,,,,TODO: SUGGEST I2 (official domain inside someone else's); check L2 first; NS edns2.ultradns.biz.; VT not checked
-ample-lion-5321.chatgpt.site,apple,,,,TODO: hosting platform chatgpt.site; VT not checked
-azmazon.top,amazon,,,,TODO: NS leonard.ns.cloudflare.com.; VT not checked
-apply-trust.cards,apple,,,,"TODO: GONE: NXDOMAIN now, but it existed when the certificate was issued (expired, deleted or taken down?): check crt.sh and VT history; VT not checked"
+live.com.office.testcasb.manu1.myshn.net,microsoft,legitimate,L2,https://success.skyhighsecurity.com/Skyhigh_CASB/06_Skyhigh_CASB_Sanctioned_Applications/01_Skyhigh_CASB_Native_Sanctioned_Apps/Skyhigh_CASB_for_Office_365/Reverse_Proxy_for_Office_365_via_Azure_AD,Skyhigh CASB documented Office 365 reverse-proxy suffix; embedded Microsoft URL is expected
+ample-lion-5321.chatgpt.site,apple,legitimate,L2,https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites,Auto-generated word-word-number app name on ChatGPT Sites; ample is 1 edit from apple
+azmazon.top,amazon,uncertain,U1,,azmazon is a 1-edit Amazon variant; no action word or unrelated business found
+apply-trust.cards,apple,malicious,M2,https://transparencyreport.google.com/safe-browsing/search?url=apply-trust.cards,NXDOMAIN per supplied data; Google Safe Browsing reports unsafe content
 microsoftcustomersupportteamagent.ph,microsoft,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
 facebook-check-user-login.ph,facebook,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
 xn--wllsfago-5eb93d.org.ph,wellsfargo,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.org.ph (162.4.84.242)
 facebook--status-account-accessing-reviewing.ph,facebook,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
-netflix.com.id-vmess-vvip-18.topvpn.my.id,netflix,,,,TODO: SUGGEST I2 (official domain inside someone else's); check L2 first; NS adel.ns.cloudflare.com.; VT not checked
+netflix.com.id-vmess-vvip-18.topvpn.my.id,netflix,legitimate,L2,https://check-host.cc/id/as/8849/address-space,VMess VPN server naming; passive DNS lists analogous brand-prefix VMess hosts on topvpn.my.id
 www.98765facebook-account-verification-warning-notice-alert.ph,facebook,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
 www.facebookloginzenithnetworknow.com.ph,facebook,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.com.ph (162.4.84.242)
-idsh5.dropbx.uk,dropbox,,,,TODO: NS ns1.box.post-bobs.co.uk.; VT not checked
-apply-ed.online,apple,,,,TODO: NS ns1.nameserver.net.au.; VT not checked
-goog1e.com.co,google,,,,TODO: NS dan.ns.cloudflare.com.; VT not checked
+idsh5.dropbx.uk,dropbox,legitimate,L2,https://support.bobsbusiness.co.uk/hc/cyberlearn-support/en/categories/phishing-allowlisting,CyberLearn lists dropbx.uk as an authorized security-awareness phishing-simulation domain
+apply-ed.online,apple,legitimate,L2,https://www.crunchbase.com/organization/apply-ed,"Apply-ED is a home-education product name; Australian nameserver is consistent, exact operator unverified"
+goog1e.com.co,google,uncertain,U1,,goog1e uses ASCII digit 1 instead of l; no action word and not a Unicode homograph
 www.facebooksupportteamsupportdeskinstanthelp.ph,facebook,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
-ample-drake-6758.chatgpt.site,apple,,,,TODO: hosting platform chatgpt.site; VT not checked
-ample-emu-3833.chatgpt.site,apple,,,,TODO: hosting platform chatgpt.site; VT not checked
-openam-mut-18c5fc767a.forgeblocks.com,openai,,,,TODO: hosting platform forgeblocks.com; VT not checked
-ample-larch-2283.chatgpt.site,apple,,,,TODO: hosting platform chatgpt.site; VT not checked
-www.chatgpti.net,chatgpt,,,,"TODO: NS joan.dnspod.net.; registrant Domains By Proxy, LLC; VT not checked"
-yaoho.ca,yahoo,,,,TODO: NS parking1.whc.ca.; VT not checked
-openia.ru,openai,,,,TODO: NS ns1.jino.ru.; VT not checked
-cn-whetsapp.hl.cn,whatsapp,,,,TODO: NS megan.ns.cloudflare.com.; VT not checked
+ample-drake-6758.chatgpt.site,apple,legitimate,L2,https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites,Auto-generated word-word-number app name on ChatGPT Sites; ample is 1 edit from apple
+ample-emu-3833.chatgpt.site,apple,legitimate,L2,https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites,Auto-generated word-word-number app name on ChatGPT Sites; ample is 1 edit from apple
+openam-mut-18c5fc767a.forgeblocks.com,openai,legitimate,L2,https://cdn-docs.pingidentity.com/archive/pdf/sdks/latest/sdks.pdf#page=159,ForgeRock/Ping Identity Cloud OpenAM tenant; openam is 1 edit from openai
+ample-larch-2283.chatgpt.site,apple,legitimate,L2,https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites,Auto-generated word-word-number app name on ChatGPT Sites; ample is 1 edit from apple
+www.chatgpti.net,chatgpt,uncertain,U1,,"chatgpti is a 1-edit ChatGPT variant; indexed title references OpenAI, but no rule confirms brand imitation"
+yaoho.ca,yahoo,uncertain,U1,,yaoho resembles yahoo; parking nameservers but no matching public urlscan screenshot in last 30 days
+openia.ru,openai,uncertain,U1,,openia transposes the last two letters of openai; no listed action word or unrelated business confirmed
+cn-whetsapp.hl.cn,whatsapp,uncertain,U1,,whetsapp resembles WhatsApp; no listed action word or unrelated business found
 facebooklogin-industrial-v3.com.ph,facebook,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.com.ph (162.4.84.242)
 www.facebooksupportteamservicelivesupportteamline.ph,facebook,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
-www.applx.store,apple,,,,TODO: NS ns1.renewyourname.net.; VT not checked
-helpyahoo.pages.dev,yahoo,,,,TODO: hosting platform pages.dev; SUGGEST I1 (yahoo + help); check L2 first; VT not checked
-case-3966.help,chase,,,,TODO: NS adel.ns.cloudflare.com.; VT not checked
+www.applx.store,apple,uncertain,U1,,applx is a 1-edit Apple variant; no link to the unrelated Applx tools business or parking screenshot established
+helpyahoo.pages.dev,yahoo,impersonation,I1,,Yahoo + help on Pages hosting; Safe Browsing: no unsafe content found; no matching public urlscan results in last 30 days
+case-3966.help,chase,uncertain,U1,,case is an ordinary word but numbered .help hostname has no established purpose; no full brand or clear listed action word in the label
 www.dev.google-search-tool-secure-help.ph,google,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
-ai-nstagram-agent.workers.dev,instagram,,,,TODO: hosting platform workers.dev; VT not checked
-facelook.co,facebook,,,,TODO: NS ns1.abovedomains.com.; VT not checked
-chaze.click,chase,,,,TODO: NS donovan.ns.cloudflare.com.; VT not checked
+ai-nstagram-agent.workers.dev,instagram,uncertain,U1,,nstagram is an Instagram typo and agent is not a listed action word; app purpose unconfirmed
+facelook.co,facebook,uncertain,U1,,facelook is a 1-edit Facebook variant; parking-like DNS but no matching public urlscan screenshot in last 30 days
+chaze.click,chase,uncertain,U1,,chaze is a 1-edit Chase variant; no listed action word or independent business found
 catalogue.5facebook-password-reset-token-confirm-secure-login.ph,facebook,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
-m.facebook.com.admin-mcas-df.ms,facebook,,,,TODO: SUGGEST I2 (official domain inside someone else's); check L2 first; NS ns1-02.azure-dns.com.; VT not checked
-me.xgoogle.click,google,,,,TODO: NS liv.ns.cloudflare.com.; VT not checked
-counbase-log-in.pages.dev,coinbase,,,,TODO: hosting platform pages.dev; VT not checked
-www.staging.cagliari-case.it,chase,,,,TODO: NS ns1.dnshigh.com.; VT not checked
+m.facebook.com.admin-mcas-df.ms,facebook,legitimate,L2,https://canon.whisper.security/host/admin-mcas-df.ms,Microsoft Defender cloud-app proxy variant; m.facebook.com is the proxied hostname
+me.xgoogle.click,google,uncertain,U1,,xgoogle is a one-character addition to google; no listed action word or independent business found
+counbase-log-in.pages.dev,coinbase,impersonation,I1,,counbase is 1 edit from coinbase + log-in (login) on Pages hosting; Safe Browsing: no unsafe content found; no matching public urlscan results in last 30 days
+www.staging.cagliari-case.it,chase,legitimate,L2,https://www.immobiliare.it/en/agenzie-immobiliari/212382/cagliari-case/,Cagliari Case real-estate agency in Italy; staging is a development subdomain
 www.microsoftoutlookemailsupportdesklinecontact.ph,microsoft,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
 www.help-center-coinbase-prime-business-pro-support-crystal.com.ph,coinbase,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.com.ph (162.4.84.242)
-www.www.kanezyzg.manage-netflixaccount.134-209-251-140.cpanel.site,netflix,,,,TODO: hosting platform cpanel.site; SUGGEST I1 (netflix + account); check L2 first; VT not checked
+www.www.kanezyzg.manage-netflixaccount.134-209-251-140.cpanel.site,netflix,impersonation,I1,,Netflix + account on shared cPanel host; Safe Browsing: no unsafe content found; no matching public urlscan results in last 30 days
 microsoftcustomersupportteamliveteamhelp.ph,microsoft,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
-medscapelive.com.admin-mcas-df.ms,microsoft,,,,TODO: SUGGEST I2 (official domain inside someone else's); check L2 first; NS ns1-02.azure-dns.com.; VT not checked
-inc-word-view.officeapps.live.com.office.testcasb.manu1.myshn.net,microsoft,,,,TODO: SUGGEST I2 (official domain inside someone else's); check L2 first; NS edns2.ultradns.biz.; VT not checked
-openab.tw,openai,,,,TODO: NS cheryl.ns.cloudflare.com.; VT not checked
+medscapelive.com.admin-mcas-df.ms,microsoft,legitimate,L1,https://canon.whisper.security/host/admin-mcas-df.ms,Microsoft-owned Defender cloud-app proxy suffix admin-mcas-df.ms
+inc-word-view.officeapps.live.com.office.testcasb.manu1.myshn.net,microsoft,legitimate,L2,https://success.skyhighsecurity.com/Skyhigh_CASB/06_Skyhigh_CASB_Sanctioned_Applications/01_Skyhigh_CASB_Native_Sanctioned_Apps/Skyhigh_CASB_for_Office_365/Reverse_Proxy_for_Office_365_via_Azure_AD,Skyhigh CASB documented Office 365 reverse-proxy suffix; embedded Microsoft URL is expected
+openab.tw,openai,uncertain,U1,,openab is 1 edit from openai; no listed action word or unrelated product found
 facebook--status-account-actcp.ph,facebook,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
-www.pavpal.me,paypal,,,,TODO: NS ns1.ii50.parklogic.com.; VT not checked
-openam-mut-3165a5c2d6.forgeblocks.com,openai,,,,TODO: hosting platform forgeblocks.com; VT not checked
+www.pavpal.me,paypal,parked,P1,https://urlscan.io/result/01a251db-119e-74fd-bab5-7b780c749bac/,Existing pavpal.me urlscan screenshot shows a parked advertising page; no I1-I3 trigger
+openam-mut-3165a5c2d6.forgeblocks.com,openai,legitimate,L2,https://cdn-docs.pingidentity.com/archive/pdf/sdks/latest/sdks.pdf#page=159,ForgeRock/Ping Identity Cloud OpenAM tenant; openam is 1 edit from openai
 8765facebook-password-reset-token-confirm-secure-login.ph,facebook,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
-ample-orbit-3079.chatgpt.site,apple,,,,TODO: hosting platform chatgpt.site; VT not checked
+ample-orbit-3079.chatgpt.site,apple,legitimate,L2,https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites,Auto-generated word-word-number app name on ChatGPT Sites; ample is 1 edit from apple
 instagram-payment-secure-confirm-process.ph,instagram,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
-chatgpt5-1stemer.workers.dev,chatgpt,,,,TODO: hosting platform workers.dev; VT not checked
-teams.live.com.meet.joinnow.meeting.jpwrehemahousehotel.com,microsoft,,,,TODO: SUGGEST I2 (official domain inside someone else's); check L2 first; NS etta.ns.cloudflare.com.; VT not checked
-dev-sbx-fast-1006142301.sandbox-kanishkaverma.sbx02.fedev.pantheonsite.io,fedex,,,,TODO: hosting platform pantheonsite.io; VT not checked
+chatgpt5-1stemer.workers.dev,chatgpt,uncertain,U1,,ChatGPT5 appears in a hosted app name; no listed action word and app purpose not confirmed
+teams.live.com.meet.joinnow.meeting.jpwrehemahousehotel.com,microsoft,impersonation,I2,,teams.live.com embedded in unrelated jpwrehemahousehotel.com domain; Safe Browsing: no unsafe content found for registrable domain; no matching public urlscan results in last 30 days
+dev-sbx-fast-1006142301.sandbox-kanishkaverma.sbx02.fedev.pantheonsite.io,fedex,legitimate,L2,https://docs.pantheon.io/guides/domains/platform-domains,Pantheon development/sandbox naming; fedev is part of environment name rather than FedEx
 wcllsfargo.org.ph,wellsfargo,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.org.ph (162.4.84.242)
 facebook-account-login-assistant-help.com.ph,facebook,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.com.ph (162.4.84.242)
 facebooklogin-consulting-agent-groups-co.ph,facebook,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
-manofamerica.com,bankofamerica,,,,TODO: NS nsg1.namebrightdns.com.; registrant HugeDomains.com; VT not checked
-case-expense-tracker.pages.dev,chase,,,,TODO: hosting platform pages.dev; VT not checked
-go.opengi.co.uk,openai,,,,TODO: NS ns1-01.azure-dns.com.; VT not checked
-dyuna-3-chast.online,chase,,,,TODO: NS ns1.vdsina.ru.; VT not checked
-yfz.operai.com.cn,openai,,,,TODO: NS grace.dnspod.net.; VT not checked
-www.www.call.wwatsapp.com,whatsapp,,,,TODO: NS ns10.nicnames.com.; VT not checked
-mtls.openam-upg-mut-7cee8c3f60.forgeblocks.com,openai,,,,TODO: hosting platform forgeblocks.com; VT not checked
-openam-mut-fc5b25bea4.forgeblocks.com,openai,,,,TODO: hosting platform forgeblocks.com; VT not checked
+manofamerica.com,bankofamerica,uncertain,U1,,"manofamerica is not Bank of America; HugeDomains registrant suggests sale, but no matching public urlscan screenshot in last 30 days"
+case-expense-tracker.pages.dev,chase,legitimate,L2,https://dictionary.cambridge.org/dictionary/english/case,case-expense-tracker is a descriptive application name; case is an ordinary word
+go.opengi.co.uk,openai,legitimate,L2,https://scoredsaas.com/product/open-gi,Open GI is a distinct insurance software business using opengi.co.uk
+dyuna-3-chast.online,chase,legitimate,L2,https://max.ru/afishadaily/AaJlcLBVNmM,Russian transliteration dyuna-3-chast means Dune part three; ordinary film-title words explain the match
+yfz.operai.com.cn,openai,legitimate,L2,https://en.pons.com/translate/italian-english/operai,operai is an Italian word meaning workers; no OpenAI-related action word
+www.www.call.wwatsapp.com,whatsapp,uncertain,U1,,wwatsapp resembles WhatsApp; call is not a listed action word and no legitimate explanation confirmed
+mtls.openam-upg-mut-7cee8c3f60.forgeblocks.com,openai,legitimate,L2,https://cdn-docs.pingidentity.com/archive/pdf/sdks/latest/sdks.pdf#page=159,ForgeRock/Ping Identity Cloud OpenAM tenant; openam is 1 edit from openai
+openam-mut-fc5b25bea4.forgeblocks.com,openai,legitimate,L2,https://cdn-docs.pingidentity.com/archive/pdf/sdks/latest/sdks.pdf#page=159,ForgeRock/Ping Identity Cloud OpenAM tenant; openam is 1 edit from openai
 www.1instagram-followers-update-tool-extra-gift-pro.ph,instagram,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
 instagramlogin-verifyteamwhoiswho.ph,instagram,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
 facebook-support-verify-webinar.ph,facebook,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
-accountapal.app,paypal,,,,TODO: NS drew.ns.cloudflare.com.; VT not checked
+accountapal.app,paypal,uncertain,U1,,accountapal contains account but apal is not PayPal or a one-edit variant; purpose unconfirmed
 www.amazon-client-supportfog.ph,amazon,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
-n8n.openati.org,openai,,,,TODO: NS ns1.dns-parking.com.; VT not checked
-secure040-chase.ink,chase,,,,TODO: SUGGEST I1 (chase + secure); check L2 first; NS darwin.ns.cloudflare.com.; VT not checked
+n8n.openati.org,openai,uncertain,U1,,openati resembles OpenAI and n8n is a workflow tool; connection to a real OpenATI project unverified
+secure040-chase.ink,chase,impersonation,I1,,Chase + secure on an unrelated domain; Safe Browsing: no available data; no matching public urlscan results in last 30 days
 bankofamerica-secure-customerservice.ph,bankofamerica,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
-delve.office.com.office.testcasb.manu1.myshn.net,microsoft,,,,TODO: SUGGEST I2 (official domain inside someone else's); check L2 first; NS edns2.ultradns.biz.; VT not checked
-www.ample-ideas.com,apple,,,,TODO: NS ns4.wixdns.net.; registrant AMPLE IDEAS CC; VT not checked
-www.www.account-netflix.144-76-43-236.cpanel.site,netflix,,,,TODO: hosting platform cpanel.site; SUGGEST I1 (netflix + account); check L2 first; VT not checked
-console.openbi.ph,openai,,,,TODO: NS joyce.ns.cloudflare.com.; VT not checked
-www.news.euixqwhm.whm.google.com.15-204-247-101.plesk.page,google,,,,TODO: hosting platform plesk.page; SUGGEST I2 (official domain inside someone else's); check L2 first; VT not checked
-www.www.www.jwwddqtd.profundis-wildcard-0555f517612c8af0093466355086041a.login.microsoftonline-billing-verification-secured-help.52-166-65-2.plesk.page,microsoft,,,,"TODO: hosting platform plesk.page; SUGGEST I1 (microsoft + login, secure, help, billing); check L2 first; VT not checked"
+delve.office.com.office.testcasb.manu1.myshn.net,microsoft,legitimate,L2,https://success.skyhighsecurity.com/Skyhigh_CASB/06_Skyhigh_CASB_Sanctioned_Applications/01_Skyhigh_CASB_Native_Sanctioned_Apps/Skyhigh_CASB_for_Office_365/Reverse_Proxy_for_Office_365_via_Azure_AD,Skyhigh CASB documented Office 365 reverse-proxy suffix; embedded Microsoft URL is expected
+www.ample-ideas.com,apple,legitimate,L2,https://www.linkedin.com/company/ampleideas,Ample Ideas consulting firm; supplied registrant AMPLE IDEAS CC matches business listing
+www.www.account-netflix.144-76-43-236.cpanel.site,netflix,impersonation,I1,,Netflix + account on shared cPanel host; Safe Browsing: no unsafe content found; no matching public urlscan results in last 30 days
+console.openbi.ph,openai,uncertain,U1,,"OpenBI is a possible business-intelligence name, but no connection to this domain established"
+www.news.euixqwhm.whm.google.com.15-204-247-101.plesk.page,google,impersonation,I2,,google.com embedded within a Plesk hostname; Safe Browsing requests a specific URL; no verdict; no matching public urlscan results in last 30 days
+www.www.www.jwwddqtd.profundis-wildcard-0555f517612c8af0093466355086041a.login.microsoftonline-billing-verification-secured-help.52-166-65-2.plesk.page,microsoft,impersonation,I1,,"Microsoftonline + login, billing, secured and help on shared Plesk host; Safe Browsing requests a specific URL; no verdict; no matching public urlscan results in last 30 days"
 facebookloginaccountaccess-check.ph,facebook,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
 facebook-account-secure-login.net.ph,facebook,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.net.ph (162.4.84.242)
 www.microsoftcustomersupportassist.ph,microsoft,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
-mtls.openam-imm-535ada0967.forgeblocks.com,openai,,,,TODO: hosting platform forgeblocks.com; VT not checked
+mtls.openam-imm-535ada0967.forgeblocks.com,openai,legitimate,L2,https://cdn-docs.pingidentity.com/archive/pdf/sdks/latest/sdks.pdf#page=159,ForgeRock/Ping Identity Cloud OpenAM tenant; openam is 1 edit from openai
 www.facebook-userlogin-verify51.ph,facebook,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
 microsoftcustomersupportteamliveservice.ph,microsoft,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
-ample-puppy-6550.chatgpt.site,apple,,,,TODO: hosting platform chatgpt.site; VT not checked
+ample-puppy-6550.chatgpt.site,apple,legitimate,L2,https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites,Auto-generated word-word-number app name on ChatGPT Sites; ample is 1 edit from apple
 facebook-login13win.com.ph,facebook,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.com.ph (162.4.84.242)
-cancel.chaser.cash,chase,,,,TODO: NS ns1hwy.name.com.; VT not checked
-easy-apply.workers.dev,apple,,,,TODO: hosting platform workers.dev; VT not checked
+cancel.chaser.cash,chase,legitimate,L2,https://sourceforge.net/software/product/Chaser.cash/,Chaser.cash is a subscription revenue-recovery service; cancel is consistent with that product
+easy-apply.workers.dev,apple,legitimate,L2,https://dictionary.cambridge.org/dictionary/english/apply,easy-apply is an ordinary application-related phrase; apply is not Apple
 microsoftcustomersupportteamcall.ph,microsoft,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
-mtls.openam-upg-imm-fc5b25bea4.forgeblocks.com,openai,,,,TODO: hosting platform forgeblocks.com; VT not checked
-mtls.openam-mut-432ef2053f.forgeblocks.com,openai,,,,TODO: hosting platform forgeblocks.com; VT not checked
+mtls.openam-upg-imm-fc5b25bea4.forgeblocks.com,openai,legitimate,L2,https://cdn-docs.pingidentity.com/archive/pdf/sdks/latest/sdks.pdf#page=159,ForgeRock/Ping Identity Cloud OpenAM tenant; openam is 1 edit from openai
+mtls.openam-mut-432ef2053f.forgeblocks.com,openai,legitimate,L2,https://cdn-docs.pingidentity.com/archive/pdf/sdks/latest/sdks.pdf#page=159,ForgeRock/Ping Identity Cloud OpenAM tenant; openam is 1 edit from openai
 microsoftcustomersupportinfo.ph,microsoft,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
-betflix-win666.net,netflix,,,,TODO: NS eric.ns.cloudflare.com.; VT not checked
-ample-aspen-5494.chatgpt.site,apple,,,,TODO: hosting platform chatgpt.site; VT not checked
+betflix-win666.net,netflix,uncertain,U1,,betflix-win666 looks like betting branding rather than Netflix login; exact gambling operator not confirmed
+ample-aspen-5494.chatgpt.site,apple,legitimate,L2,https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites,Auto-generated word-word-number app name on ChatGPT Sites; ample is 1 edit from apple
 facebook-bertelsmann-secure-mail.com.ph,facebook,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.com.ph (162.4.84.242)
-openam-mut-ffbb48cfc7.forgeblocks.com,openai,,,,TODO: hosting platform forgeblocks.com; VT not checked
-blog.gabby-appli.com,apple,,,,TODO: NS dns105.ovh.net.; VT not checked
-beta.officeapps.live.com.office.testcasb.manu1.myshn.net,microsoft,,,,TODO: SUGGEST I2 (official domain inside someone else's); check L2 first; NS edns2.ultradns.biz.; VT not checked
-cpcontacts.xgoogle.click,google,,,,TODO: NS liv.ns.cloudflare.com.; VT not checked
-openam-mut-3e732aec82.forgeblocks.com,openai,,,,TODO: hosting platform forgeblocks.com; VT not checked
-security.live.com.office.testcasb.manu1.myshn.net,microsoft,,,,TODO: SUGGEST I2 (official domain inside someone else's); check L2 first; NS edns2.ultradns.biz.; VT not checked
+openam-mut-ffbb48cfc7.forgeblocks.com,openai,legitimate,L2,https://cdn-docs.pingidentity.com/archive/pdf/sdks/latest/sdks.pdf#page=159,ForgeRock/Ping Identity Cloud OpenAM tenant; openam is 1 edit from openai
+blog.gabby-appli.com,apple,legitimate,L2,https://play.google.com/store/apps/details?gl=us&id=com.seregena.gabby.partner,Gabby mobile application uses gabby-appli.com for its published support email
+beta.officeapps.live.com.office.testcasb.manu1.myshn.net,microsoft,legitimate,L2,https://success.skyhighsecurity.com/Skyhigh_CASB/06_Skyhigh_CASB_Sanctioned_Applications/01_Skyhigh_CASB_Native_Sanctioned_Apps/Skyhigh_CASB_for_Office_365/Reverse_Proxy_for_Office_365_via_Azure_AD,Skyhigh CASB documented Office 365 reverse-proxy suffix; embedded Microsoft URL is expected
+cpcontacts.xgoogle.click,google,uncertain,U1,,xgoogle is a one-character addition to google; cpcontacts subdomain but no listed action word or independent business found
+openam-mut-3e732aec82.forgeblocks.com,openai,legitimate,L2,https://cdn-docs.pingidentity.com/archive/pdf/sdks/latest/sdks.pdf#page=159,ForgeRock/Ping Identity Cloud OpenAM tenant; openam is 1 edit from openai
+security.live.com.office.testcasb.manu1.myshn.net,microsoft,legitimate,L2,https://success.skyhighsecurity.com/Skyhigh_CASB/06_Skyhigh_CASB_Sanctioned_Applications/01_Skyhigh_CASB_Native_Sanctioned_Apps/Skyhigh_CASB_for_Office_365/Reverse_Proxy_for_Office_365_via_Azure_AD,Skyhigh CASB documented Office 365 reverse-proxy suffix; embedded Microsoft URL is expected
 facebook-password-change-update-media-secure-notify.ph,facebook,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
-www.chasse-landes.com,chase,,,,TODO: NS ns4.wixdns.net.; VT not checked
-cache.netflix.com.rajasa.comnirezz.my.id,netflix,,,,TODO: SUGGEST I2 (official domain inside someone else's); check L2 first; NS bethany.ns.cloudflare.com.; VT not checked
-memorial-app-ot-dev-feat-memorial-etching-editor-finish.wahoo-ghost.ts.net,yahoo,,,,TODO: hosting platform ts.net; VT not checked
-openam-mut-9e38a4f98a.forgeblocks.com,openai,,,,TODO: hosting platform forgeblocks.com; VT not checked
-eyqaxulm.netflix-signin-verifying-billing-secure-payment-update.146-190-36-149.cpanel.site,netflix,,,,"TODO: hosting platform cpanel.site; SUGGEST I1 (netflix + verify, secure, billing, update); check L2 first; VT not checked"
-laaventuradevivirla.edex.es,fedex,,,,TODO: NS ns1.serviciodns.es.; VT not checked
+www.chasse-landes.com,chase,legitimate,L2,https://www.landes.gouv.fr/actions-de-letat/eau-environnement-risques-naturels-et-technologiques/chasse-et-milieux-naturels/chasse,chasse means hunting in French; Landes is a French department with hunting activity
+cache.netflix.com.rajasa.comnirezz.my.id,netflix,legitimate,L2,https://ktpsakti.com/bug-xl-terbaru-yang-masih-aktif-dan-cara-menggunakannya/,Documented cache.netflix.com VPN bug-host naming pattern; exact operator not independently verified
+memorial-app-ot-dev-feat-memorial-etching-editor-finish.wahoo-ghost.ts.net,yahoo,legitimate,L2,https://tailscale.com/docs/concepts/tailnet-name,Tailscale documents random word-pair tailnet names; wahoo-ghost is not Yahoo branding
+openam-mut-9e38a4f98a.forgeblocks.com,openai,legitimate,L2,https://cdn-docs.pingidentity.com/archive/pdf/sdks/latest/sdks.pdf#page=159,ForgeRock/Ping Identity Cloud OpenAM tenant; openam is 1 edit from openai
+eyqaxulm.netflix-signin-verifying-billing-secure-payment-update.146-190-36-149.cpanel.site,netflix,impersonation,I1,https://urlscan.io/result/01a27d3a-28ed-74b9-8a0d-a7a298d6cd11/,"Netflix + verify, billing, secure and update on shared cPanel host; Safe Browsing: no available data; recent urlscan reports do not establish a fake Netflix page; latest has no screenshot"
+laaventuradevivirla.edex.es,fedex,legitimate,L2,https://edex.es/pdf/transparencia/Estatutos-de-Fundacion-EDEX.pdf#page=1,EDEX is a documented Spanish nonprofit; la aventura de vivirla is a Spanish phrase
 www.netflix-clone-orbit-login-admin-panel.ph,netflix,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
-appleid-support.com,apple,,,,TODO: SUGGEST I1 (apple + support); check L2 first; NS elliot.ns.cloudflare.com.; VT not checked
-openam-upg-imm-236eab5c65.forgeblocks.com,openai,,,,TODO: hosting platform forgeblocks.com; VT not checked
-ample-sole-7646.chatgpt.site,apple,,,,TODO: hosting platform chatgpt.site; VT not checked
-linkedln.com.br,linkedin,,,,TODO: NS major.ns.cloudflare.com.; VT not checked
+appleid-support.com,apple,impersonation,I1,https://urlscan.io/result/01a228a1-e8e0-76af-b176-7a8eb24fb329/,"Apple ID + support on unrelated domain; Safe Browsing: no unsafe content found; existing urlscan screenshot is 404, not an imitation page"
+openam-upg-imm-236eab5c65.forgeblocks.com,openai,legitimate,L2,https://cdn-docs.pingidentity.com/archive/pdf/sdks/latest/sdks.pdf#page=159,ForgeRock/Ping Identity Cloud OpenAM tenant; openam is 1 edit from openai
+ample-sole-7646.chatgpt.site,apple,legitimate,L2,https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites,Auto-generated word-word-number app name on ChatGPT Sites; ample is 1 edit from apple
+linkedln.com.br,linkedin,uncertain,U1,,linkedln uses ASCII l instead of i; no listed action word or Unicode homograph
 facebook-help-deletion-request.ph,facebook,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
-outlook.com.office.testcasb.manu1.myshn.net,microsoft,,,,TODO: SUGGEST I2 (official domain inside someone else's); check L2 first; NS edns2.ultradns.biz.; VT not checked
-colnbase.info,coinbase,,,,TODO: NS ns1.dnsowl.com.; VT not checked
-superfly.appe.com.ar,apple,,,,TODO: NS ns1.digitalocean.com.; VT not checked
-www.o9.chasy-ocenka-onlain.ru,chase,,,,TODO: NS jessica.ns.cloudflare.com.; VT not checked
+outlook.com.office.testcasb.manu1.myshn.net,microsoft,legitimate,L2,https://success.skyhighsecurity.com/Skyhigh_CASB/06_Skyhigh_CASB_Sanctioned_Applications/01_Skyhigh_CASB_Native_Sanctioned_Apps/Skyhigh_CASB_for_Office_365/Reverse_Proxy_for_Office_365_via_Azure_AD,Skyhigh CASB documented Office 365 reverse-proxy suffix; embedded Microsoft URL is expected
+colnbase.info,coinbase,uncertain,U1,,colnbase uses ASCII l instead of i; no listed action word or Unicode homograph
+superfly.appe.com.ar,apple,uncertain,U1,,appe is 1 edit from apple; superfly subdomain but unrelated business not confirmed
+www.o9.chasy-ocenka-onlain.ru,chase,legitimate,L2,https://controlpanel.pinhok.com/cdn/kbpdf/english/russian/russian-clothes.pdf#page=3,Russian transliteration chasy-ocenka-onlain means watches/clock online appraisal; chasy is not Chase
 www.8765432facebooksupportphoneverificationwatchdeskcenter.ph,facebook,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
-the-case.nl,chase,,,,TODO: NS ns0.transip.net.; VT not checked
-openam-upg-imm-cfa86af399.forgeblocks.com,openai,,,,TODO: hosting platform forgeblocks.com; VT not checked
-openam-bnagansur4.forgeblocks.com,openai,,,,TODO: hosting platform forgeblocks.com; VT not checked
-mp-dnsd-ksl-1.case.edu,chase,,,,TODO: NS ns.CWRU.edu.; VT not checked
-dualstack.us-east-2.amazonaws.comortal.vwqqvqqtliofigwj.l.tunwg.com,amazon,,,,TODO: SUGGEST I2 (official domain inside someone else's); check L2 first; NS aida.ns.cloudflare.com.; VT not checked
-www.openui.social,openai,,,,TODO: NS ns1qsy.name.com.; VT not checked
-www.xyz-case.com,chase,,,,TODO: NS ns65.domaincontrol.com.; VT not checked
+the-case.nl,chase,legitimate,L2,https://www.scamadviser.com/check-website/the-case.nl,"the-case uses ordinary English words; indexed metadata identifies an art/entertainment site, not Chase"
+openam-upg-imm-cfa86af399.forgeblocks.com,openai,legitimate,L2,https://cdn-docs.pingidentity.com/archive/pdf/sdks/latest/sdks.pdf#page=159,ForgeRock/Ping Identity Cloud OpenAM tenant; openam is 1 edit from openai
+openam-bnagansur4.forgeblocks.com,openai,legitimate,L2,https://cdn-docs.pingidentity.com/archive/pdf/sdks/latest/sdks.pdf#page=159,ForgeRock/Ping Identity Cloud OpenAM tenant; openam is 1 edit from openai
+mp-dnsd-ksl-1.case.edu,chase,legitimate,L2,https://www.whois.com/whois/case.edu,Case Western Reserve University domain; supplied CWRU nameserver corroborates
+dualstack.us-east-2.amazonaws.comortal.vwqqvqqtliofigwj.l.tunwg.com,amazon,uncertain,U1,https://github.com/ntnj/tunwg,tunwg.com is a documented tunneling service; amazonaws.comortal is not a complete amazonaws.com suffix; customer purpose unverified
+www.openui.social,openai,uncertain,U1,https://github.com/openui/open-ui,"OpenUI is a real technical term/project, but connection to openui.social is not established"
+www.xyz-case.com,chase,legitimate,L2,https://architectcommerce.com/es/shops/category/electronics?country=hk&page=2,XYZ Phone Cases is listed as an electronics retailer at xyz-case.com
 www.facebook-userlogin-verify48.ph,facebook,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
 www.facebooklogin-automotive.com.ph,facebook,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.com.ph (162.4.84.242)
-yyahoo.ca,yahoo,,,,TODO: NS parking1.whc.ca.; VT not checked
-www.amber-appel.com,apple,,,,TODO: NS ns4.wixdns.net.; VT not checked
-www.update.google.com.89.58.60.184.sslip.io,google,,,,TODO: SUGGEST I2 (official domain inside someone else's); check L2 first; NS ns-00.nip.io.; VT not checked
-velux-chatgp-5685.chatgpt.site,chatgpt,,,,TODO: hosting platform chatgpt.site; VT not checked
-cloud-coinbase-login.pages.dev,coinbase,,,,TODO: hosting platform pages.dev; SUGGEST I1 (coinbase + login); check L2 first; VT not checked
-www.feex.bet,fedex,,,,TODO: NS ns31.domaincontrol.com.; VT not checked
+yyahoo.ca,yahoo,uncertain,U1,,yyahoo is a 1-edit Yahoo variant; parking nameservers but no matching public urlscan screenshot in last 30 days
+www.amber-appel.com,apple,legitimate,L2,https://www.linkedin.com/in/amber-appel-9a90b271,Amber Appel matches an ordinary given name and surname; not Apple branding; exact owner unverified
+www.update.google.com.89.58.60.184.sslip.io,google,impersonation,I1,https://urlscan.io/result/01a27f5e-f889-720c-a911-3d78b99bde66/,Google + update and google.com embedded in unrelated sslip.io hostname; Safe Browsing: no unsafe content found; existing urlscan timed out; no imitation screenshot
+velux-chatgp-5685.chatgpt.site,chatgpt,uncertain,U1,https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites,velux-chatgp-number is not the ordinary word-word-number pattern; ChatGPT typo but no action word or verified app purpose
+cloud-coinbase-login.pages.dev,coinbase,impersonation,I1,https://urlscan.io/result/01a27fdc-e598-7022-a656-d8ff0609cf31/,"Coinbase + login on Pages hosting; Safe Browsing: no unsafe content found; urlscan shows Cloudflare suspected-phishing warning, not a Coinbase imitation page"
+www.feex.bet,fedex,uncertain,U1,,feex resembles FedEx; unrelated FeeX brand exists but no connection to this .bet domain established
 xn--bankofarerica-227f.ph,bankofamerica,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
-www.www.www.npejqbut.profundis-wildcard-0555f517612c8af0093466355086041a.login.microsoftonline-billing-verification-secured-help.52-166-65-2.plesk.page,microsoft,,,,"TODO: hosting platform plesk.page; SUGGEST I1 (microsoft + login, secure, help, billing); check L2 first; VT not checked"
-openam-mut-7e036cd619.forgeblocks.com,openai,,,,TODO: hosting platform forgeblocks.com; VT not checked
+www.www.www.npejqbut.profundis-wildcard-0555f517612c8af0093466355086041a.login.microsoftonline-billing-verification-secured-help.52-166-65-2.plesk.page,microsoft,impersonation,I1,,"Microsoftonline + login, billing, secured and help on shared Plesk host; Safe Browsing requests a specific URL; no verdict; no matching public urlscan results in last 30 days"
+openam-mut-7e036cd619.forgeblocks.com,openai,legitimate,L2,https://cdn-docs.pingidentity.com/archive/pdf/sdks/latest/sdks.pdf#page=159,ForgeRock/Ping Identity Cloud OpenAM tenant; openam is 1 edit from openai
 facebook-login200spinbonuscash.com.ph,facebook,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.com.ph (162.4.84.242)
-phase.co.jp,chase,,,,TODO: NS ns1.dns.ne.jp.; VT not checked
-www.www.bfyiqpqz.agqcayip.sjvxxgti.login.microsoftonline-billing-verification-secured-help.82-146-35-087.cpanel.site,microsoft,,,,"TODO: hosting platform cpanel.site; SUGGEST I1 (microsoft + login, secure, help, billing); check L2 first; VT not checked"
-www.www.www.www.netflix-signin-verifying-billing-secure-payment-update.85-202-13-022.cpanel.site,netflix,,,,"TODO: hosting platform cpanel.site; SUGGEST I1 (netflix + verify, secure, billing, update); check L2 first; VT not checked"
-coenbase-wallatxextenson.wasmer.app,coinbase,,,,TODO: hosting platform wasmer.app; VT not checked
+phase.co.jp,chase,legitimate,L2,https://compalyze.co.jp/company/2180002037319,Phase Out is a Japanese media-authoring company listed at phase.co.jp
+www.www.bfyiqpqz.agqcayip.sjvxxgti.login.microsoftonline-billing-verification-secured-help.82-146-35-087.cpanel.site,microsoft,impersonation,I1,,"Microsoftonline + login, billing, secured and help on shared cPanel host; Safe Browsing: no unsafe content found; no matching public urlscan results in last 30 days"
+www.www.www.www.netflix-signin-verifying-billing-secure-payment-update.85-202-13-022.cpanel.site,netflix,impersonation,I1,,"Netflix + verify, billing, secure and update on shared cPanel host; Safe Browsing: no unsafe content found; no matching public urlscan results in last 30 days"
+coenbase-wallatxextenson.wasmer.app,coinbase,uncertain,U1,,coenbase is 1 edit from coinbase; wallatxextenson resembles wallet extension but no exact listed action word
 www.87654facebooksupportphoneverificationwatchteamwatchhub.ph,facebook,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
-www.apply-trust.cards,apple,,,,"TODO: GONE: NXDOMAIN now, but it existed when the certificate was issued (expired, deleted or taken down?): check crt.sh and VT history; VT not checked"
-tstu2011500.lab.wal-mart.com,walmart,,,,TODO: NS a1-101.akam.net.; VT not checked
-case-nova.com,chase,,,,"TODO: NS ns53.domaincontrol.com.; registrant Domains By Proxy, LLC; VT not checked"
+www.apply-trust.cards,apple,malicious,M2,https://transparencyreport.google.com/safe-browsing/search?url=apply-trust.cards,NXDOMAIN per supplied data; Google Safe Browsing reports unsafe content for parent domain
+tstu2011500.lab.wal-mart.com,walmart,legitimate,L1,https://corporate.walmart.com/content/dam/corporate/documents/newsroom/2025/04/24/walmart-releases-2025-annual-report-and-proxy-statement/walmart-inc-2025-proxy-statement.pdf?cid=esgreport#page=40,Walmart corporate proxy statement lists official wal-mart.com email addresses
+case-nova.com,chase,legitimate,L2,https://www.merchantgenius.io/shop/url/case-nova.com,Case Nova is a Shopify store name; ordinary case product wording
