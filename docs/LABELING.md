@@ -63,3 +63,8 @@ Record the single best link in `evidence_url` and the rule ID in `rule`.
 - 2026-12-16, before any labeling: reduced the review sample from 100 to 50 to save time
   for flags. Only the first 50 rows of labels/run2_review.csv are labeled; rows are in
   random draw order, so they are a uniform random sample. The 100-row file is unchanged.
+- 2026-12-16, while labeling flag row 3: added rule N1, checked before all others.
+  N1 Not registered: the registrable domain has no NS records and resolves exactly like an
+  invented name in the same suffix (registry wildcard to a parking server) -> label
+  "parked", rule N1. Nobody controls content there, so it counts as an incorrect flag.
+  Applied to every row, including rows labeled before it was added.
