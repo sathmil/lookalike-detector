@@ -68,3 +68,12 @@ Record the single best link in `evidence_url` and the rule ID in `rule`.
   invented name in the same suffix (registry wildcard to a parking server) -> label
   "parked", rule N1. Nobody controls content there, so it counts as an incorrect flag.
   Applied to every row, including rows labeled before it was added.
+- 2026-12-17: N1 narrowed. It now requires a registry wildcard (the domain and an invented
+  name both resolve, to the same addresses). Three rows where both were NXDOMAIN had been
+  labeled N1 by mistake (apply-trust.cards, www.apply-trust.cards, netflixcrypto.netcrypto.team);
+  they existed at issuance and are gone now, so they are labeled by the other rules instead.
+- 2026-12-17: VirusTotal (M1) not run. Malicious evidence comes only from manual Google Safe
+  Browsing lookups (M2) and existing urlscan scans (M3), checked for rows that reach the
+  impersonation step. Strict precision is therefore a lower bound.
+- 2026-12-17: L1 evidence also includes certificates issued by the brand's own issuing CA
+  (seen in the run's `domains.issuer`), since only the brand can obtain those.

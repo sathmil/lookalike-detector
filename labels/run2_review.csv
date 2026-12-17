@@ -1,54 +1,54 @@
 hostname,brands,label,rule,evidence_url,notes
-rk-company-9875.chatgpt-team.site,chatgpt,,,,
-auto-s1409095m2-pbi-kv-httpszonecd.zcd.w.api.fabric.microsoft-int.com,microsoft,,,,
-auto-s1409108mi7-pbi-kv-httpszone19.z19.w.api.fabric.microsoft-int.com,microsoft,,,,
-bing-mctool.cluster-local.microsoft-falcon.net,microsoft,,,,
-snug-goose-8954.chatgpt.site,google,,,,
-netflixcrypto.netcrypto.team,netflix,,,,
-atlus-2085.chatgpt-team.site,chatgpt,,,,
-hamphrey-msa-3300.chatgpt-team.site,chatgpt,,,,
-tart-root-7184.chatgpt-team.site,chatgpt,,,,
-www.whatsapp.grupostelegrama.website,whatsapp,,,,
-doxbox.io,dropbox,,,,
-5bw34f4oku2uep0xwyg78t.mq.eusc-de-east-1.on.amazonwebservices.eu,amazon,,,,
-gro-repu-9652.chatgpt-team.site,chatgpt,,,,
-www.ubstagram.com,instagram,,,,
-chswi-tun.apigw.myfamily.benefits.amazon.dev,amazon,,,,
-ventanas-rom-4447.chatgpt-team.site,chatgpt,,,,
-auto-s1409107mza9-pbi-kv-httpszone14.z14.w.api.fabric.microsoft-int.com,microsoft,,,,
-wyldwolf-gam-7200.chatgpt-team.site,chatgpt,,,,
-emrc-025066260158-us-east-1-99.uat.aws.jpmchase.net,chase,,,,
-xn--instaga-2id0i.ph,instagram,,,,
-workspace-162376.chatgpt-team.site,chatgpt,,,,
-auto-s1409106mzi3-pbi-kv-httpszone9e.z9e.w.api.fabric.microsoft-int.com,microsoft,,,,
-emrc-1-025066260158-us-east-1-2.uat.aws.jpmchase.net,chase,,,,
-auto-s1409098mi3-pbi-kv-httpszoneb6.zb6.w.api.fabric.microsoft-int.com,microsoft,,,,
-auto-s1409095m2-pbi-kv-httpszone8c.z8c.w.api.fabric.microsoft-int.com,microsoft,,,,
-pers-nliches-2168.chatgpt-team.site,chatgpt,,,,
-www.dosign.ch,docusign,,,,
-te-f308376562fb4aae8b.ecs.cn-north-1.on.amazonwebservices.com.cn,amazon,,,,
-auto-s1409088ma3-pbi-kv-httpszone71.z71.w.api.fabric.microsoft-int.com,microsoft,,,,
-mark-white-2259.chatgpt-team.site,chatgpt,,,,
-shef-fiery-k-1193.chatgpt-team.site,chatgpt,,,,
-facebook-security-password-reset-im.ph,facebook,,,,
-dhlbyron.mttaborpreschool.org,dhl,,,,
-emrc-025066257037-us-east-1-91.test.aws.jpmchase.net,chase,,,,
-witty-dace-2017.chatgpt-team.site,chatgpt,,,,
-auto-s1409092mza8-pbi-kv-httpszone37.z37.w.api.fabric.microsoft-int.com,microsoft,,,,
-auto-s1409049ma8-pbi-kv-httpszoneb5.zb5.w.api.fabric.microsoft-int.com,microsoft,,,,
-auto-s1120980vzi9-pbi-kv-httpszone97.z97.w.api.fabric.microsoft-int.com,microsoft,,,,
-mai-dfw-prod.ingress.neu.microsoft-falcon.net,microsoft,,,,
-auto-s1409049ma8-pbi-kv-httpszone14.z14.w.api.fabric.microsoft-int.com,microsoft,,,,
-auto-s1408946mpf4-pbi-kv-httpszone14.z14.w.api.fabric.microsoft-int.com,microsoft,,,,
-espacio-de-t-6046.chatgpt-team.site,chatgpt,,,,
-amazing-philippine-theater.ph,amazon,,,,
-auto-s1396682m3-pbi-kv-httpszonecc.zcc.w.api.fabric.microsoft-int.com,microsoft,,,,
-5n32gmvvj773ljuj.mq-gamma.cn-north-1.on.amazonwebservices.com.cn,amazon,,,,
-emrc-1-025066260158-us-east-1-47.uat.aws.jpmchase.net,chase,,,,
-auto-s1409081mpf5-pbi-kv-httpszone36.z36.w.api.fabric.microsoft-int.com,microsoft,,,,
-auto-s1409081mpf5-pbi-kv-httpszone4f.z4f.w.api.fabric.microsoft-int.com,microsoft,,,,
-facebook-pageview-auth10.ph,facebook,,,,
-zd0.userdatafunctions.fabric.microsoft-int.com,microsoft,,,,
+rk-company-9875.chatgpt-team.site,chatgpt,,,,TODO: NS bowen.ns.cloudflare.com.; VT not checked
+auto-s1409095m2-pbi-kv-httpszonecd.zcd.w.api.fabric.microsoft-int.com,microsoft,,,,TODO: NS ns1-04.azure-dns.com.; VT not checked
+auto-s1409108mi7-pbi-kv-httpszone19.z19.w.api.fabric.microsoft-int.com,microsoft,,,,TODO: NS ns1-04.azure-dns.com.; VT not checked
+bing-mctool.cluster-local.microsoft-falcon.net,microsoft,legitimate,L1,https://lookup.icann.org/en/lookup?name=microsoft-falcon.net,AUTO: whois registrant 'Microsoft Corporation'
+snug-goose-8954.chatgpt.site,google,,,,TODO: hosting platform chatgpt.site; VT not checked
+netflixcrypto.netcrypto.team,netflix,,,,"TODO: GONE: NXDOMAIN now, but it existed when the certificate was issued (expired, deleted or taken down?): check crt.sh and VT history; VT not checked"
+atlus-2085.chatgpt-team.site,chatgpt,,,,TODO: NS bowen.ns.cloudflare.com.; VT not checked
+hamphrey-msa-3300.chatgpt-team.site,chatgpt,,,,TODO: NS bowen.ns.cloudflare.com.; VT not checked
+tart-root-7184.chatgpt-team.site,chatgpt,,,,TODO: NS bowen.ns.cloudflare.com.; VT not checked
+www.whatsapp.grupostelegrama.website,whatsapp,,,,TODO: NS ns8910.banahosting.com.; VT not checked
+doxbox.io,dropbox,,,,TODO: NS ivy.ns.cloudflare.com.; VT not checked
+5bw34f4oku2uep0xwyg78t.mq.eusc-de-east-1.on.amazonwebservices.eu,amazon,,,,TODO: NS ns-1520.awsdns-eusc-62.nl.; VT not checked
+gro-repu-9652.chatgpt-team.site,chatgpt,,,,TODO: NS bowen.ns.cloudflare.com.; VT not checked
+www.ubstagram.com,instagram,,,,TODO: NS mid8.ns1.sslparking.com.; registrant c/o whoisproxy.com; VT not checked
+chswi-tun.apigw.myfamily.benefits.amazon.dev,amazon,,,,TODO: NS ns-101.awsdns-12.com.; VT not checked
+ventanas-rom-4447.chatgpt-team.site,chatgpt,,,,TODO: NS bowen.ns.cloudflare.com.; VT not checked
+auto-s1409107mza9-pbi-kv-httpszone14.z14.w.api.fabric.microsoft-int.com,microsoft,,,,TODO: NS ns1-04.azure-dns.com.; VT not checked
+wyldwolf-gam-7200.chatgpt-team.site,chatgpt,,,,TODO: NS bowen.ns.cloudflare.com.; VT not checked
+emrc-025066260158-us-east-1-99.uat.aws.jpmchase.net,chase,legitimate,L1,https://lookup.icann.org/en/lookup?name=jpmchase.net,"AUTO: whois registrant 'JPMorgan Chase Bank, National Association'"
+xn--instaga-2id0i.ph,instagram,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
+workspace-162376.chatgpt-team.site,chatgpt,,,,TODO: NS bowen.ns.cloudflare.com.; VT not checked
+auto-s1409106mzi3-pbi-kv-httpszone9e.z9e.w.api.fabric.microsoft-int.com,microsoft,,,,TODO: NS ns1-04.azure-dns.com.; VT not checked
+emrc-1-025066260158-us-east-1-2.uat.aws.jpmchase.net,chase,legitimate,L1,https://lookup.icann.org/en/lookup?name=jpmchase.net,"AUTO: whois registrant 'JPMorgan Chase Bank, National Association'"
+auto-s1409098mi3-pbi-kv-httpszoneb6.zb6.w.api.fabric.microsoft-int.com,microsoft,,,,TODO: NS ns1-04.azure-dns.com.; VT not checked
+auto-s1409095m2-pbi-kv-httpszone8c.z8c.w.api.fabric.microsoft-int.com,microsoft,,,,TODO: NS ns1-04.azure-dns.com.; VT not checked
+pers-nliches-2168.chatgpt-team.site,chatgpt,,,,TODO: NS bowen.ns.cloudflare.com.; VT not checked
+www.dosign.ch,docusign,,,,TODO: NS ch.pro.io.; VT not checked
+te-f308376562fb4aae8b.ecs.cn-north-1.on.amazonwebservices.com.cn,amazon,,,,TODO: NS ns-1302.awsdns-cn-17.net.; VT not checked
+auto-s1409088ma3-pbi-kv-httpszone71.z71.w.api.fabric.microsoft-int.com,microsoft,,,,TODO: NS ns1-04.azure-dns.com.; VT not checked
+mark-white-2259.chatgpt-team.site,chatgpt,,,,TODO: NS bowen.ns.cloudflare.com.; VT not checked
+shef-fiery-k-1193.chatgpt-team.site,chatgpt,,,,TODO: NS bowen.ns.cloudflare.com.; VT not checked
+facebook-security-password-reset-im.ph,facebook,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
+dhlbyron.mttaborpreschool.org,dhl,,,,TODO: NS launch1.spaceship.net.; VT not checked
+emrc-025066257037-us-east-1-91.test.aws.jpmchase.net,chase,legitimate,L1,https://lookup.icann.org/en/lookup?name=jpmchase.net,"AUTO: whois registrant 'JPMorgan Chase Bank, National Association'"
+witty-dace-2017.chatgpt-team.site,chatgpt,,,,TODO: NS bowen.ns.cloudflare.com.; VT not checked
+auto-s1409092mza8-pbi-kv-httpszone37.z37.w.api.fabric.microsoft-int.com,microsoft,,,,TODO: NS ns1-04.azure-dns.com.; VT not checked
+auto-s1409049ma8-pbi-kv-httpszoneb5.zb5.w.api.fabric.microsoft-int.com,microsoft,,,,TODO: NS ns1-04.azure-dns.com.; VT not checked
+auto-s1120980vzi9-pbi-kv-httpszone97.z97.w.api.fabric.microsoft-int.com,microsoft,,,,TODO: NS ns1-04.azure-dns.com.; VT not checked
+mai-dfw-prod.ingress.neu.microsoft-falcon.net,microsoft,legitimate,L1,https://lookup.icann.org/en/lookup?name=microsoft-falcon.net,AUTO: whois registrant 'Microsoft Corporation'
+auto-s1409049ma8-pbi-kv-httpszone14.z14.w.api.fabric.microsoft-int.com,microsoft,,,,TODO: NS ns1-04.azure-dns.com.; VT not checked
+auto-s1408946mpf4-pbi-kv-httpszone14.z14.w.api.fabric.microsoft-int.com,microsoft,,,,TODO: NS ns1-04.azure-dns.com.; VT not checked
+espacio-de-t-6046.chatgpt-team.site,chatgpt,,,,TODO: NS bowen.ns.cloudflare.com.; VT not checked
+amazing-philippine-theater.ph,amazon,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
+auto-s1396682m3-pbi-kv-httpszonecc.zcc.w.api.fabric.microsoft-int.com,microsoft,,,,TODO: NS ns1-04.azure-dns.com.; VT not checked
+5n32gmvvj773ljuj.mq-gamma.cn-north-1.on.amazonwebservices.com.cn,amazon,,,,TODO: NS ns-1302.awsdns-cn-17.net.; VT not checked
+emrc-1-025066260158-us-east-1-47.uat.aws.jpmchase.net,chase,legitimate,L1,https://lookup.icann.org/en/lookup?name=jpmchase.net,"AUTO: whois registrant 'JPMorgan Chase Bank, National Association'"
+auto-s1409081mpf5-pbi-kv-httpszone36.z36.w.api.fabric.microsoft-int.com,microsoft,,,,TODO: NS ns1-04.azure-dns.com.; VT not checked
+auto-s1409081mpf5-pbi-kv-httpszone4f.z4f.w.api.fabric.microsoft-int.com,microsoft,,,,TODO: NS ns1-04.azure-dns.com.; VT not checked
+facebook-pageview-auth10.ph,facebook,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
+zd0.userdatafunctions.fabric.microsoft-int.com,microsoft,,,,TODO: NS ns1-04.azure-dns.com.; VT not checked
 no1p9xsflrnxi18hmlne88jmnewyn8sr.us-east-2.amazongamelift.com,amazon,,,,
 chasecaiduo.chatgpt.site,chase,,,,
 webxt-llm-qna.clusterset-local.microsoft-falcon.net,microsoft,,,,

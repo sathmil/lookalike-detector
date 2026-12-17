@@ -151,11 +151,15 @@ def label_row(row: dict, brands: dict, cache: dict) -> None:
             a = cached(cache, f"a:{reg}", lambda: dig("A", reg))
             probe = f"zz-unregistered-probe-7731.{ext.suffix}"   # an invented name
             a_probe = cached(cache, f"a:{probe}", lambda: dig("A", probe))
-            if a is not None and a == a_probe:
+            if a and a == a_probe:
                 row.update(label="parked", rule="N1",
-                           notes=f"AUTO: no NS; resolves like invented {probe} ({', '.join(a) or 'NXDOMAIN'})")
+                           notes=f"AUTO: no NS; resolves like invented {probe} ({', '.join(a)})")
                 return
-            facts.append(f"no NS but A={a} differs from invented name")
+            if a == []:
+                facts.append("GONE: NXDOMAIN now, but it existed when the certificate was issued "
+                             "(expired, deleted or taken down?): check crt.sh and VT history")
+            else:
+                facts.append(f"no NS but A={a} differs from invented name")
         elif ns is None:
             facts.append("NS lookup timed out")
         else:

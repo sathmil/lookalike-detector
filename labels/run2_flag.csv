@@ -56,7 +56,7 @@ www.betty-barclay-belt-lock-pick-clamp-case-kits.ph,chase,parked,N1,,AUTO: no NS
 live.com.office.testcasb.manu1.myshn.net,microsoft,,,,TODO: SUGGEST I2 (official domain inside someone else's); check L2 first; NS edns2.ultradns.biz.; VT not checked
 ample-lion-5321.chatgpt.site,apple,,,,TODO: hosting platform chatgpt.site; VT not checked
 azmazon.top,amazon,,,,TODO: NS leonard.ns.cloudflare.com.; VT not checked
-apply-trust.cards,apple,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.cards (NXDOMAIN)
+apply-trust.cards,apple,,,,"TODO: GONE: NXDOMAIN now, but it existed when the certificate was issued (expired, deleted or taken down?): check crt.sh and VT history; VT not checked"
 microsoftcustomersupportteamagent.ph,microsoft,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
 facebook-check-user-login.ph,facebook,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
 xn--wllsfago-5eb93d.org.ph,wellsfargo,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.org.ph (162.4.84.242)
@@ -196,6 +196,6 @@ www.www.bfyiqpqz.agqcayip.sjvxxgti.login.microsoftonline-billing-verification-se
 www.www.www.www.netflix-signin-verifying-billing-secure-payment-update.85-202-13-022.cpanel.site,netflix,,,,"TODO: hosting platform cpanel.site; SUGGEST I1 (netflix + verify, secure, billing, update); check L2 first; VT not checked"
 coenbase-wallatxextenson.wasmer.app,coinbase,,,,TODO: hosting platform wasmer.app; VT not checked
 www.87654facebooksupportphoneverificationwatchteamwatchhub.ph,facebook,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.ph (162.4.84.242)
-www.apply-trust.cards,apple,parked,N1,,AUTO: no NS; resolves like invented zz-unregistered-probe-7731.cards (NXDOMAIN)
+www.apply-trust.cards,apple,,,,"TODO: GONE: NXDOMAIN now, but it existed when the certificate was issued (expired, deleted or taken down?): check crt.sh and VT history; VT not checked"
 tstu2011500.lab.wal-mart.com,walmart,,,,TODO: NS a1-101.akam.net.; VT not checked
 case-nova.com,chase,,,,"TODO: NS ns53.domaincontrol.com.; registrant Domains By Proxy, LLC; VT not checked"
