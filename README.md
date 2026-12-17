@@ -115,7 +115,7 @@ PYTHONPATH=src pytest -k M2          # M2: allowlist, brand + words, subdomain, 
 PYTHONPATH=src pytest -k M3          # M3: typos, Unicode lookalikes
 PYTHONPATH=src pytest -k M4          # M4: fixes from the brand list review (private suffixes, short brands, brand + phishy word)
 PYTHONPATH=src pytest -k M5          # M5: live data (brand-owned infrastructure, fast-exit edge cases)
-PYTHONPATH=src pytest -k M6          # M6: precision fixes from run 2 labels (typo alone is review)
+PYTHONPATH=src pytest -k M6          # M6: precision fixes from run 2 labels (typo alone is review, security proxies skipped)
 ```
 
 Or by file:
@@ -136,7 +136,8 @@ PYTHONPATH=src pytest tests/test_ingest.py -v
 
 - [x] Measure baseline precision from the hand-checked sample
 - [x] Fix 1: a typo alone goes to review, not flag
-- [ ] Fix 2: ignore security proxies, allowlist verified brand infrastructure
+- [x] Fix 2a: skip security proxy suffixes
+- [ ] Fix 2b: allowlist verified brand infrastructure
 - [ ] Fix 3: DNS check to drop unregistered wildcard names
 - [ ] New 1-hour run and new labeled sample to measure precision after the fixes
 - [ ] Detect lookalike letters inside subdomains

@@ -1,0 +1,4 @@
+{
+  "_about": "Security proxy suffixes. A cloud access security broker rewrites real URLs by adding its own domain to the end (outlook.com -> outlook.com.mcas.ms), so the brand appears in front of someone else's domain, but only the proxy vendor can get certificates for these names. Hostnames under these registrable domains are skipped. Source: run 2 labels (12 of 200 flags). mcas*: Microsoft Defender for Cloud Apps, https://learn.microsoft.com/en-us/defender-cloud-apps/troubleshooting-proxy-url (nameservers: Azure DNS). myshn.net: Skyhigh Security CASB, https://success.skyhighsecurity.com/Skyhigh_CASB (nameservers: UltraDNS). Verified 12/17/2026.",
+  "suffixes": ["mcas.ms", "admin-mcas.ms", "mcas-df.ms", "admin-mcas-df.ms", "myshn.net"]
+}

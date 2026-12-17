@@ -37,6 +37,10 @@
     {"id": 34, "input": "ample-toast-8931.chatgpt.site",  "brands": ["apple"],    "detector": "typos", "expected": "review", "milestone": "M6"},
     {"id": 35, "input": "car-case.de",                    "brands": ["chase"],    "detector": "typos", "expected": "review", "milestone": "M6"},
     {"id": 36, "input": "counbase-log-in.pages.dev",      "brands": ["coinbase"], "detector": "typos", "expected": "flag",   "milestone": "M6"},
-    {"id": 37, "input": "g00gle.com",                     "brands": ["google"],   "detector": "typos", "expected": "flag",   "milestone": "M6"}
+    {"id": 37, "input": "g00gle.com",                     "brands": ["google"],   "detector": "typos", "expected": "flag",   "milestone": "M6"},
+    {"id": 38, "input": "scaleslive.com.mcas.ms",                          "brands": ["microsoft"], "detector": "subdomain", "expected": "ignore", "milestone": "M6"},
+    {"id": 39, "input": "m.facebook.com.admin-mcas-df.ms",                 "brands": ["facebook"],  "detector": "subdomain", "expected": "ignore", "milestone": "M6"},
+    {"id": 40, "input": "outlook.com.office.testcasb.manu1.myshn.net",     "brands": ["microsoft"], "detector": "subdomain", "expected": "ignore", "milestone": "M6"},
+    {"id": 41, "input": "outlook.com.mcas-verify.ms",                      "brands": ["microsoft"], "detector": "subdomain", "expected": "flag",   "milestone": "M6"}
   ]
 }
