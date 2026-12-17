@@ -33,10 +33,12 @@ CREATE TABLE IF NOT EXISTS stage2 (
 
 CREATE TABLE IF NOT EXISTS labels (
     hostname      TEXT PRIMARY KEY,
-    label         TEXT NOT NULL CHECK (label IN ('malicious', 'legitimate', 'parked', 'uncertain')),
-    rule          TEXT NOT NULL,
-    evidence_url  TEXT,
-    labeler       TEXT NOT NULL
+    label         TEXT NOT NULL CHECK (label IN
+                    ('malicious', 'impersonation', 'legitimate', 'parked', 'uncertain')),
+    rule          TEXT NOT NULL,      -- which rule in docs/LABELING.md decided it, e.g. "I1"
+    evidence_url  TEXT,               -- the one link that best supports the label
+    labeler       TEXT NOT NULL,
+    labeled_at    TEXT NOT NULL       -- UTC ISO; labels must be within 48 h of the run
 );
 
 CREATE TABLE IF NOT EXISTS junk (
