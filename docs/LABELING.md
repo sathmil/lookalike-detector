@@ -103,7 +103,10 @@ optimistic (the in-sample simulation gave 79–86%, which is not a result).
   experiment.
 
 **Run 3 deviations**
-- (none yet)
+- 2026-12-17, before any sampling: first attempt (started 15:46 UTC) discarded. The ingest process ended 
+  at 38 minutes, and the stream delivered about 29,000 hostnames a minute against about 300,000 in run 2, 
+  because the stream server kept restarting its connections to several CT logs (Starbucks wifi was bad). 
+  Server restarted, rate checked, run repeated into a new data/run3.db.
 
 ## Deviations
 
