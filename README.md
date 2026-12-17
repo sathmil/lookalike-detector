@@ -137,7 +137,7 @@ PYTHONPATH=src pytest tests/test_ingest.py -v
 - [x] Measure baseline precision from the hand-checked sample
 - [x] Fix 1: a typo alone goes to review, not flag
 - [x] Fix 2a: skip security proxy suffixes
-- [ ] Fix 2b: allowlist verified brand infrastructure
+- [x] Fix 2b: allowlist verified brand infrastructure (half of the review queue was Microsoft and JPMorgan internal domains)
 - [ ] Fix 3: DNS check to drop unregistered wildcard names
 - [ ] New 1-hour run and new labeled sample to measure precision after the fixes
 - [ ] Detect lookalike letters inside subdomains
