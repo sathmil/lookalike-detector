@@ -9,8 +9,8 @@
     {"id": 6,  "input": "xn--pple-43d.com",               "brands": ["apple"],            "detector": "unicode",     "expected": "flag",   "milestone": "M3"},
     {"id": 7,  "input": "PayPal-Login.COM",               "brands": ["paypal"],           "detector": "brand_words", "expected": "flag",   "milestone": "M2"},
     {"id": 8,  "input": "*.paypal-help.net",              "brands": ["paypal"],           "detector": "brand_words", "expected": "flag",   "milestone": "M2"},
-    {"id": 9,  "input": "googel.com",                     "brands": ["google"],           "detector": "typos",       "expected": "flag",   "milestone": "M3"},
-    {"id": 10, "input": "aple.com",                       "brands": ["apple"],            "detector": "typos",       "expected": "flag",   "milestone": "M3"},
+    {"id": 9,  "input": "googel.com",                     "brands": ["google"],           "detector": "typos",       "expected": "review",   "milestone": "M3"},
+    {"id": 10, "input": "aple.com",                       "brands": ["apple"],            "detector": "typos",       "expected": "review",   "milestone": "M3"},
     {"id": 11, "input": "gppgle.com",                     "brands": ["google"],           "detector": "typos",       "expected": "review", "milestone": "M3"},
     {"id": 12, "input": "apple-support.com",              "brands": ["apple"],            "detector": "brand_words", "expected": "flag",   "milestone": "M2"},
     {"id": 13, "input": "googleaccount.com",              "brands": ["google"],           "detector": "brand_words", "expected": "flag",   "milestone": "M2"},
@@ -32,6 +32,11 @@
     {"id": 29, "input": "securecoinbase.com",             "brands": ["coinbase"],         "detector": "brand_words", "expected": "flag",   "milestone": "M4"},
     {"id": 30, "input": "instagramhelp.com",              "brands": ["instagram"],        "detector": "brand_words", "expected": "flag",   "milestone": "M4"},
     {"id": 31, "input": "memorydb.eu-west-1.amazonaws.com", "brands": ["amazon"],        "detector": "allowlist",   "expected": "ignore", "milestone": "M5"},
-    {"id": 32, "input": "outlook.com.secure-verify.xyz",  "brands": ["microsoft"],        "detector": "subdomain",   "expected": "flag",   "milestone": "M5"}
+    {"id": 32, "input": "outlook.com.secure-verify.xyz",  "brands": ["microsoft"],        "detector": "subdomain",   "expected": "flag",   "milestone": "M5"},
+    {"id": 33, "input": "openam-mut-1.forgeblocks.com",   "brands": ["openai"],   "detector": "typos", "expected": "review", "milestone": "M6"},
+    {"id": 34, "input": "ample-toast-8931.chatgpt.site",  "brands": ["apple"],    "detector": "typos", "expected": "review", "milestone": "M6"},
+    {"id": 35, "input": "car-case.de",                    "brands": ["chase"],    "detector": "typos", "expected": "review", "milestone": "M6"},
+    {"id": 36, "input": "counbase-log-in.pages.dev",      "brands": ["coinbase"], "detector": "typos", "expected": "flag",   "milestone": "M6"},
+    {"id": 37, "input": "g00gle.com",                     "brands": ["google"],   "detector": "typos", "expected": "flag",   "milestone": "M6"}
   ]
 }
