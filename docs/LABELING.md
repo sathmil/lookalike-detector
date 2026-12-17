@@ -7,7 +7,7 @@ if a rule turns out to be wrong, note it in "Deviations" at the bottom instead.
 
 - Run 2 (1h baseline, commit 6326ff4, 2026-12-16 19:20–20:20 UTC).
 - Unit: one hostname. Group = its worst outcome (flag beats review).
-- 200 flagged hosts (of 982) and 100 review-only hosts (of 18,573), drawn uniformly
+- 200 flagged hosts (of 982) and 50 review-only hosts (of 18,573), drawn uniformly
   at random by `scripts/sample.py --seed 20261216`. Sample files are committed before labeling.
 - Sample files show hostname and brand only, never score or detector, so the label
   isn't influenced by how confident the detector was.
@@ -60,4 +60,6 @@ Record the single best link in `evidence_url` and the rule ID in `rule`.
 
 ## Deviations
 
-(none yet)
+- 2026-12-16, before any labeling: reduced the review sample from 100 to 50 to save time
+  for flags. Only the first 50 rows of labels/run2_review.csv are labeled; rows are in
+  random draw order, so they are a uniform random sample. The 100-row file is unchanged.
