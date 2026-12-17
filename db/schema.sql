@@ -67,3 +67,13 @@ CREATE TABLE IF NOT EXISTS stats (
     flagged     INTEGER NOT NULL,
     reviewed    INTEGER NOT NULL
 );
+
+-- Filled after a run by python -m detector.dnscheck: is the hostname's domain registered?
+CREATE TABLE IF NOT EXISTS dns (
+    hostname    TEXT PRIMARY KEY,
+    domain      TEXT,               -- registrable domain looked up; NULL for hosting platforms
+    status      TEXT NOT NULL CHECK (status IN
+                  ('registered', 'wildcard', 'gone', 'no_ns', 'unknown', 'platform')),
+    detail      TEXT,               -- what DNS answered, e.g. "NS ns1.google.com."
+    checked_at  TEXT NOT NULL
+);

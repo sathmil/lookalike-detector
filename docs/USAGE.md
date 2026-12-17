@@ -208,8 +208,22 @@ sqlite3 data/detector.db "SELECT detector, strength, evidence FROM matches WHERE
 | `results` | hostname and brand: score and outcome |
 | `matches` | hostname, brand and detector: strength and evidence |
 | `labels` | hand-labeled hostname |
+| `dns` | DNS check per hostname: registered, wildcard (unregistered), gone, no_ns, unknown, platform |
 
 Full definitions: `db/schema.sql`.
+
+## DNS check (after each run)
+
+```shell
+PYTHONPATH=src python -m detector.dnscheck --run 3
+```
+
+Looks up every flagged or reviewed domain of the run (about a minute for 3,200 domains) and stores
+one status per hostname in the `dns` table. Names that resolve exactly like an invented name under
+the same suffix (the `.ph` registry answers for every name) are marked `wildcard` and left out of
+labeling samples; `sample.py` refuses to run until the check has. It asks 1.1.1.1 directly, because
+home and office resolvers can filter answers. Statuses are explained at the top of
+`src/detector/dnscheck.py`.
 
 ## Labeling
 

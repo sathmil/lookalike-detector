@@ -23,10 +23,12 @@ def pool(conn: sqlite3.Connection, run_id: int, outcome: str) -> list[tuple[str,
     # this clause only applies to the review group: drop hosts that were also flagged
     not_flagged = ("" if outcome == "flag" else
                    "AND r.hostname NOT IN (SELECT hostname FROM results WHERE outcome = 'flag')")
+        # drop names nobody registered (python -m detector.dnscheck; see docs/LABELING.md N1)
     sql = f"""
         SELECT r.hostname, group_concat(r.brand, ' ')
         FROM results r JOIN domains d USING (hostname)
         WHERE d.run_id = ? AND r.outcome = ? {not_flagged}
+          AND r.hostname NOT IN (SELECT hostname FROM dns WHERE status = 'wildcard')
         GROUP BY r.hostname
         ORDER BY r.hostname"""
     # ORDER BY: a fixed order before sampling, so the same seed always picks the same hosts
@@ -50,6 +52,11 @@ def main() -> None:
             sys.exit(f"{out} already exists; refusing to overwrite labels")
 
     conn = sqlite3.connect(args.db)
+    checked = conn.execute("SELECT count(*) FROM dns JOIN domains USING (hostname) WHERE run_id = ?",
+                           (args.run,)).fetchone()[0]
+    if checked == 0:
+        sys.exit(f"run {args.run} has no DNS check yet; first run: "
+                 f"PYTHONPATH=src python -m detector.dnscheck --run {args.run}")
     rng = random.Random(args.seed)   # its own generator: nothing else can disturb the draw
     Path("labels").mkdir(exist_ok=True)
     for group, k in groups.items():

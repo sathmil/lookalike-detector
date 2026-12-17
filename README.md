@@ -102,7 +102,7 @@ Running on the live stream needs Docker. Setup and all options are in [docs/USAG
 PYTHONPATH=src pytest
 ```
 
-Runs all 70 tests in under a second, with no network needed.
+Runs all 86 tests in under a second, with no network needed.
 
 Detection cases are plain data in `tests/cases.json`: hostname, brand, expected outcome, and the
 detector expected to fire. Each case is tagged with the milestone that added it, so you can run one
@@ -127,6 +127,7 @@ Or by file:
 | `tests/test_ingest.py` | live ingest without a network: message parsing, the dedupe window, batched writes, per-minute counters, and what each reported number means |
 | `tests/test_store.py` | the database creates every table |
 | `tests/test_analyze.py` | the statistics behind precision: Wilson intervals and the uncertain-row range |
+| `tests/test_dnscheck.py` | check if each stored hostname's domain is actually registered |
 
 ```shell
 PYTHONPATH=src pytest tests/test_ingest.py -v
@@ -138,7 +139,7 @@ PYTHONPATH=src pytest tests/test_ingest.py -v
 - [x] Fix 1: a typo alone goes to review, not flag
 - [x] Fix 2a: skip security proxy suffixes
 - [x] Fix 2b: allowlist verified brand infrastructure (half of the review queue was Microsoft and JPMorgan internal domains)
-- [ ] Fix 3: DNS check to drop unregistered wildcard names
+- [x] Fix 3: DNS check drops unregistered wildcard names (caught 63 of 64 hand-labeled ones, none wrongly)
 - [ ] New 1-hour run and new labeled sample to measure precision after the fixes
 - [ ] Detect lookalike letters inside subdomains
 
