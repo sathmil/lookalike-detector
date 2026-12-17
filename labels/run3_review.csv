@@ -1,51 +1,51 @@
 hostname,brands,label,rule,evidence_url,notes
-tvp-veil-gla-3871.chatgpt-team.site,chatgpt,,,,
-i-d-tourisme-3368.chatgpt-team.site,chatgpt,,,,
-notexistswww.765www.8765432ap-northeast-1.vpce.amazonmap.medellin.onl,amazon,,,,
-doncasterscoutshop.appee.co.uk,apple,,,,
-terveystalo.chatgpt-team.site,chatgpt,,,,
-openam-mr-2920aa3101.forgeblocks.com,openai,,,,
-dopebox-eua.pages.dev,dropbox,,,,
-uu1iktgserlvegkyjwvm4xnm9tk7kidu.eu-west-2.amazongamelift.com,amazon,,,,
-middlebow65.chatgpt-team.site,chatgpt,,,,
-hkjnotexistsnotexists72whm.1436ap-northeast-1.vpce.amazonmap.medellin.onl,amazon,,,,
-my-coding-pl-6394.chatgpt-team.site,chatgpt,,,,
-collin-wilso-8428.chatgpt-team.site,chatgpt,,,,
-openaiexpo.com,openai,,,,
-aerunb-9518.chatgpt-team.site,chatgpt,,,,
-case-compass.online,chase,,,,
-michael-mcle-1946.chatgpt-team.site,chatgpt,,,,
-eric-whatsapp.duckdns.org,whatsapp,,,,
-sparx-8454.chatgpt-team.site,chatgpt,,,,
-roranje-0462.chatgpt-team.site,chatgpt,,,,
-amazonasjornal.com.br,amazon,,,,
-applecfg.pages.dev,apple,,,,
-www.open-networks.de,openai,,,,
-yahoo.voyance-astrologie.wengo.fr,yahoo,,,,
-workspace-105480.chatgpt-team.site,chatgpt,,,,
-www.opengl-tutorial.com,openai,,,,
-openaibuzz.com,openai,,,,
-werkruimte-v-5703.chatgpt-team.site,chatgpt,,,,
-login.testing.capchase.com,chase,,,,
-chaso.ch,chase,,,,
-amano.live,amazon,,,,
-rhcapitalinv-0877.chatgpt-team.site,chatgpt,,,,
-68xaqlpuystjqi5o.mq-gamma.eusc-de-east-1.on.amazonwebservices.eu,amazon,,,,
-3cvwuac66j4nkmfq.mq-gamma.cn-north-1.on.amazonwebservices.com.cn,amazon,,,,
-plt-team-2248.chatgpt-team.site,chatgpt,,,,
-caimmunity-6007.chatgpt-team.site,chatgpt,,,,
-5j2qzzs6neu36oth.mq-gamma.cn-north-1.on.amazonwebservices.com.cn,amazon,,,,
-admin.theappleplace.com.br,apple,,,,
-www.manobamerica.org,bankofamerica,,,,
-pod545-6789.chatgpt-team.site,chatgpt,,,,
-rebel-market-6176.chatgpt-team.site,chatgpt,,,,
-town-of-sout-1158.chatgpt-team.site,chatgpt,,,,
-openam-mr-b70d1b37d3.forgeblocks.com,openai,,,,
-jennifer-joc-7975.chatgpt-team.site,chatgpt,,,,
-www.chaseautotransportgroup.com,chase,,,,
-innovarte-ai-1951.chatgpt-team.site,chatgpt,,,,
-espa-o-de-tr-0518.chatgpt-team.site,chatgpt,,,,
-signalisatio-1806.chatgpt-team.site,chatgpt,,,,
-itsagrom.com,instagram,,,,
-callbox-chat-9964.chatgpt-team.site,chatgpt,,,,
-ocadmin-graphql-vxwna-canry-chap-canary.prod.netflix.net,netflix,,,,
+tvp-veil-gla-3871.chatgpt-team.site,chatgpt,uncertain,U1,,chatgpt-team.site ownership unverified; no official OpenAI documentation found
+i-d-tourisme-3368.chatgpt-team.site,chatgpt,uncertain,U1,,chatgpt-team.site ownership unverified; no official OpenAI documentation found
+notexistswww.765www.8765432ap-northeast-1.vpce.amazonmap.medellin.onl,amazon,uncertain,U1,,Scanner-style amazonmap name; not an official Amazon domain; no action word
+doncasterscoutshop.appee.co.uk,apple,legitimate,L2,https://doncasterscouts.org.uk/about/our-facilities/district-shop,Doncaster Scout Shop is a real unrelated business; Appee hosting pattern
+terveystalo.chatgpt-team.site,chatgpt,uncertain,U1,,chatgpt-team.site ownership unverified; no official OpenAI documentation found
+openam-mr-2920aa3101.forgeblocks.com,openai,legitimate,L2,https://cdn-docs.pingidentity.com/archive/pdf/sdks/latest/sdks.pdf#page=159,ForgeRock Identity Cloud tenant; OpenAM product is one edit from OpenAI
+dopebox-eua.pages.dev,dropbox,legitimate,L2,https://www.documentarytube.com/blog/best-link-for-dopebox-r-dopebox/,DopeBox is an unrelated streaming-site name; not Dropbox
+uu1iktgserlvegkyjwvm4xnm9tk7kidu.eu-west-2.amazongamelift.com,amazon,legitimate,L1,https://lookup.icann.org/en/lookup?name=amazongamelift.com,"AUTO: whois registrant 'Amazon Technologies, Inc.'"
+middlebow65.chatgpt-team.site,chatgpt,uncertain,U1,,chatgpt-team.site ownership unverified; no official OpenAI documentation found
+hkjnotexistsnotexists72whm.1436ap-northeast-1.vpce.amazonmap.medellin.onl,amazon,uncertain,U1,,Scanner-style amazonmap name; not an official Amazon domain; no action word
+my-coding-pl-6394.chatgpt-team.site,chatgpt,uncertain,U1,,chatgpt-team.site ownership unverified; no official OpenAI documentation found
+collin-wilso-8428.chatgpt-team.site,chatgpt,uncertain,U1,,chatgpt-team.site ownership unverified; no official OpenAI documentation found
+openaiexpo.com,openai,uncertain,U1,,OpenAI + expo; no ownership or independent event verified; no listed action word
+aerunb-9518.chatgpt-team.site,chatgpt,uncertain,U1,,chatgpt-team.site ownership unverified; no official OpenAI documentation found
+case-compass.online,chase,legitimate,L2,https://dictionary.cambridge.org/dictionary/english/case,Case and compass are ordinary words; no bank-specific term
+michael-mcle-1946.chatgpt-team.site,chatgpt,uncertain,U1,,chatgpt-team.site ownership unverified; no official OpenAI documentation found
+eric-whatsapp.duckdns.org,whatsapp,uncertain,U1,,WhatsApp alone with personal name on dynamic DNS; ownership and purpose unverified
+sparx-8454.chatgpt-team.site,chatgpt,uncertain,U1,,chatgpt-team.site ownership unverified; no official OpenAI documentation found
+roranje-0462.chatgpt-team.site,chatgpt,uncertain,U1,,chatgpt-team.site ownership unverified; no official OpenAI documentation found
+amazonasjornal.com.br,amazon,legitimate,L2,,Amazonas is a Brazilian state and jornal means newspaper; exact publisher unverified
+applecfg.pages.dev,apple,uncertain,U1,,Apple + cfg on Pages; cfg not a listed action word; purpose unverified
+www.open-networks.de,openai,legitimate,L2,,Open networks is an ordinary computing phrase unrelated to OpenAI
+yahoo.voyance-astrologie.wengo.fr,yahoo,legitimate,L2,https://inpi.doctrine.fr/M20090370.pdf#page=2,Wengo is a real French astrology service; Yahoo partner association inferred not verified
+workspace-105480.chatgpt-team.site,chatgpt,uncertain,U1,,chatgpt-team.site ownership unverified; no official OpenAI documentation found
+www.opengl-tutorial.com,openai,legitimate,L2,,OpenGL tutorial describes graphics programming; exact site operator unverified
+openaibuzz.com,openai,uncertain,U1,,Hostinger dns-parking nameserver alone does not establish a parking page
+werkruimte-v-5703.chatgpt-team.site,chatgpt,uncertain,U1,,chatgpt-team.site ownership unverified; no official OpenAI documentation found
+login.testing.capchase.com,chase,legitimate,L2,https://www.thomvest.com/portfolio/capchase,Capchase is an independent fintech company; testing login is unrelated to Chase
+chaso.ch,chase,uncertain,U1,,Chaso resembles Chase; no independent exact-domain business verified
+amano.live,amazon,uncertain,U1,,Amano resembles Amazon; no exact-domain business verified
+rhcapitalinv-0877.chatgpt-team.site,chatgpt,uncertain,U1,,chatgpt-team.site ownership unverified; no official OpenAI documentation found
+68xaqlpuystjqi5o.mq-gamma.eusc-de-east-1.on.amazonwebservices.eu,amazon,legitimate,L1,https://docs.aws.eu/esc/latest/userguide/cognito.html,Amazon own certificate issuer in supplied data; AWS European domain
+3cvwuac66j4nkmfq.mq-gamma.cn-north-1.on.amazonwebservices.com.cn,amazon,legitimate,L1,https://docs.amazonaws.cn/en_us/eks/latest/userguide/cluster-endpoint.html,Amazon own certificate issuer in supplied data; AWS China domain
+plt-team-2248.chatgpt-team.site,chatgpt,uncertain,U1,,chatgpt-team.site ownership unverified; no official OpenAI documentation found
+caimmunity-6007.chatgpt-team.site,chatgpt,uncertain,U1,,chatgpt-team.site ownership unverified; no official OpenAI documentation found
+5j2qzzs6neu36oth.mq-gamma.cn-north-1.on.amazonwebservices.com.cn,amazon,legitimate,L1,https://docs.amazonaws.cn/en_us/eks/latest/userguide/cluster-endpoint.html,Amazon own certificate issuer in supplied data; AWS China domain
+admin.theappleplace.com.br,apple,uncertain,U1,,The Apple Place could be a shop; no exact-domain business or brand ownership verified
+www.manobamerica.org,bankofamerica,uncertain,U1,,No independent business or brand ownership verified; no listed action word
+pod545-6789.chatgpt-team.site,chatgpt,uncertain,U1,,chatgpt-team.site ownership unverified; no official OpenAI documentation found
+rebel-market-6176.chatgpt-team.site,chatgpt,uncertain,U1,,chatgpt-team.site ownership unverified; no official OpenAI documentation found
+town-of-sout-1158.chatgpt-team.site,chatgpt,uncertain,U1,,chatgpt-team.site ownership unverified; no official OpenAI documentation found
+openam-mr-b70d1b37d3.forgeblocks.com,openai,legitimate,L2,https://cdn-docs.pingidentity.com/archive/pdf/sdks/latest/sdks.pdf#page=159,ForgeRock Identity Cloud tenant; OpenAM product is one edit from OpenAI
+jennifer-joc-7975.chatgpt-team.site,chatgpt,uncertain,U1,,chatgpt-team.site ownership unverified; no official OpenAI documentation found
+www.chaseautotransportgroup.com,chase,legitimate,L2,https://specstream.ai/data/businesses/b2b-transportation-and-storage-companies/florida-united-states,Chase Auto Transport Group is a documented independent transport business
+innovarte-ai-1951.chatgpt-team.site,chatgpt,uncertain,U1,,chatgpt-team.site ownership unverified; no official OpenAI documentation found
+espa-o-de-tr-0518.chatgpt-team.site,chatgpt,uncertain,U1,,chatgpt-team.site ownership unverified; no official OpenAI documentation found
+signalisatio-1806.chatgpt-team.site,chatgpt,uncertain,U1,,chatgpt-team.site ownership unverified; no official OpenAI documentation found
+itsagrom.com,instagram,uncertain,U1,,Instagram-like name with no listed action word; no independent business verified
+callbox-chat-9964.chatgpt-team.site,chatgpt,uncertain,U1,,chatgpt-team.site ownership unverified; no official OpenAI documentation found
+ocadmin-graphql-vxwna-canry-chap-canary.prod.netflix.net,netflix,legitimate,L1,https://netflixtechblog.com/building-a-resilient-data-platform-with-write-ahead-log-at-netflix-127b6712359a,Netflix engineering blog documents netflix.net; service hostname under brand domain
