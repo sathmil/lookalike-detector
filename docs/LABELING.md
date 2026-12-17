@@ -107,6 +107,10 @@ optimistic (the in-sample simulation gave 79–86%, which is not a result).
   at 38 minutes, and the stream delivered about 29,000 hostnames a minute against about 300,000 in run 2, 
   because the stream server kept restarting its connections to several CT logs (Starbucks wifi was bad). 
   Server restarted, rate checked, run repeated into a new data/run3.db.
+- 2026-12-17, at sampling: only 70 flagged hosts remained after the DNS check (432 flagged,
+  362 marked wildcard, all .ph), fewer than the planned 200, so sample.py took all 70. The
+  flag group is a census of the run; Wilson intervals are still reported (n = 70), and the
+  decision rule is unchanged. Review sample: 50 of 7,376, as planned.
 
 ## Deviations
 
