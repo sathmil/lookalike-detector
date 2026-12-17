@@ -66,7 +66,7 @@ def cached(cache: dict, key: str, fetch):
 def dig(kind: str, name: str) -> list[str] | None:
     """DNS answers for one record type. None means the lookup itself failed (timeout)."""
     r = subprocess.run(["dig", "+short", "+time=3", "+tries=2", kind, name],
-                       capture_output=True, text=True)
+                       capture_output=True, text=True, errors="replace")
     if r.returncode != 0:
         return None
     return sorted(line for line in r.stdout.split() if line)
@@ -75,7 +75,8 @@ def dig(kind: str, name: str) -> list[str] | None:
 def whois_org(domain: str) -> str | None:
     """Registrant organization from whois, if the registry shows one."""
     try:
-        r = subprocess.run(["whois", domain], capture_output=True, text=True, timeout=30)
+        r = subprocess.run(["whois", domain], capture_output=True, text=True,
+                           errors="replace", timeout=30)
     except subprocess.TimeoutExpired:
         return None              # some whois servers never answer: treat as "no registrant shown"
     # [ \t]* not \s*: an empty field must not swallow the newline and grab the next line
