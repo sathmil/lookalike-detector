@@ -1,7 +1,7 @@
 # Lookalike Domain Detector
 > Finds phishing domains that imitate real brands, as soon as their security certificates are issued.
 
-**19.8M** hostnames checked in 1 hour · **24×** faster after profiling · **5** detectors · **62** tests
+**19.8M** hostnames checked in 1 hour · **24×** faster after profiling · **5** detectors · **70** tests
 
 `Python` · `asyncio` · `SQLite` · `Docker` · `Certificate Transparency` · `DNS`
 
@@ -58,8 +58,14 @@ From a 1-hour run on the live stream:
   second, with identical results.
 * **93% of early alerts were the brands' own servers**, such as Amazon's `amazonaws.com`. Verifying
   and allowlisting those domains removed them.
-* **Precision: in progress.** A random sample of 200 flags is being checked by hand, using rules
-  written down *before* looking at the data ([docs/LABELING.md](docs/LABELING.md)).
+* **Baseline precision: 10.5–12.7%** (95% CI 7–19%) on a blind random sample of 200 flags, labeled
+  with rules written down *before* looking at the data ([docs/LABELING.md](docs/LABELING.md)).
+  Every false alarm was traced to a cause:
+  * **30%** were unregistered `.ph` names. The `.ph` registry answers for every name, so a parking
+    server gets certificates for names nobody registered.
+  * **25%** were real words and products one letter from a brand (`openam` → openai,
+    `ample` → apple, `case` → chase).
+  * **6%** were corporate security proxies that add their own domain to real URLs (`.mcas.ms`).
 
 ## A few key decisions
 
@@ -90,15 +96,55 @@ PYTHONPATH=src python -c "from detector.pipeline import detect; print(detect('pa
 
 Running on the live stream needs Docker. Setup and all options are in [docs/USAGE.md](docs/USAGE.md).
 
+## Tests
+
+```shell
+PYTHONPATH=src pytest
+```
+
+Runs all 70 tests in under a second, with no network needed.
+
+Detection cases are plain data in `tests/cases.json`: hostname, brand, expected outcome, and the
+detector expected to fire. Each case is tagged with the milestone that added it, so you can run one
+group at a time:
+
+```shell
+PYTHONPATH=src pytest -k normalize   # M1: normalize() (Unicode decoding, public suffix split)
+PYTHONPATH=src pytest -k M1          # M1: junk input handled end to end
+PYTHONPATH=src pytest -k M2          # M2: allowlist, brand + words, subdomain, scoring
+PYTHONPATH=src pytest -k M3          # M3: typos, Unicode lookalikes
+PYTHONPATH=src pytest -k M4          # M4: fixes from the brand list review (private suffixes, short brands, brand + phishy word)
+PYTHONPATH=src pytest -k M5          # M5: live data (brand-owned infrastructure, fast-exit edge cases)
+PYTHONPATH=src pytest -k M6          # M6: precision fixes from run 2 labels (typo alone is review)
+```
+
+Or by file:
+
+| File | Tests |
+|---|---|
+| `tests/test_normalize.py` | hostname cleanup: Unicode/punycode decoding, wildcards, public suffixes, junk |
+| `tests/test_cases.py` | every detection case in `tests/cases.json`, end to end through `detect()` |
+| `tests/test_ingest.py` | live ingest without a network: message parsing, the dedupe window, batched writes, per-minute counters, and what each reported number means |
+| `tests/test_store.py` | the database creates every table |
+| `tests/test_analyze.py` | the statistics behind precision: Wilson intervals and the uncertain-row range |
+
+```shell
+PYTHONPATH=src pytest tests/test_ingest.py -v
+```
+
 ## Next steps
 
-- [ ] Measure precision from the hand-checked sample
-- [ ] Fix the biggest sources of false alarms, run again, compare
+- [x] Measure baseline precision from the hand-checked sample
+- [x] Fix 1: a typo alone goes to review, not flag
+- [ ] Fix 2: ignore security proxies, allowlist verified brand infrastructure
+- [ ] Fix 3: DNS check to drop unregistered wildcard names
+- [ ] New 1-hour run and new labeled sample to measure precision after the fixes
 - [ ] Detect lookalike letters inside subdomains
 
 ## Known limitations
 
-* `typos` can flag ordinary words close to short brand names (`case` is one letter from `chase`).
+* A typo of a brand alone (`googel.com`) goes to review, not flag, unless it comes with a phishy word
+  or lookalike digits (`paypa1.com`). This trades a little recall for far fewer false alarms.
 * "Unique" means not seen in the last 5–10 minutes, not unique across all time.
 
 ## Credits
