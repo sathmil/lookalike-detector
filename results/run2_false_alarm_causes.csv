@@ -1,0 +1,50 @@
+group,cause,count,share_of_sample
+flag,unregistered .ph names (registry wildcard),60,0.3
+flag,*.forgeblocks.com (hosting platform),22,0.11
+flag,*.chatgpt.site (hosting platform),11,0.055
+flag,myshn.net,7,0.035
+flag,case.edu,5,0.025
+flag,admin-mcas-df.ms,3,0.015
+flag,chasse-landes.com,2,0.01
+flag,ample-ideas.com,2,0.01
+flag,comnirezz.my.id,2,0.01
+flag,*.id.forgerock.io (hosting platform),1,0.005
+flag,adoba.com.tr,1,0.005
+flag,mcas.ms,1,0.005
+flag,mcas-df.ms,1,0.005
+flag,car-case.de,1,0.005
+flag,case.nu,1,0.005
+flag,dobe-art-studio.com,1,0.005
+flag,check-appel.de,1,0.005
+flag,topvpn.my.id,1,0.005
+flag,dropbx.uk,1,0.005
+flag,apply-ed.online,1,0.005
+flag,cagliari-case.it,1,0.005
+flag,pavpal.me,1,0.005
+flag,*.pantheonsite.io (hosting platform),1,0.005
+flag,*.pages.dev (hosting platform),1,0.005
+flag,opengi.co.uk,1,0.005
+flag,dyuna-3-chast.online,1,0.005
+flag,operai.com.cn,1,0.005
+flag,chaser.cash,1,0.005
+flag,*.workers.dev (hosting platform),1,0.005
+flag,gabby-appli.com,1,0.005
+flag,*.ts.net (hosting platform),1,0.005
+flag,edex.es,1,0.005
+flag,chasy-ocenka-onlain.ru,1,0.005
+flag,the-case.nl,1,0.005
+flag,xyz-case.com,1,0.005
+flag,amber-appel.com,1,0.005
+flag,phase.co.jp,1,0.005
+flag,wal-mart.com,1,0.005
+flag,case-nova.com,1,0.005
+review,microsoft-int.com,16,0.32
+review,jpmchase.net,4,0.08
+review,unregistered .ph names (registry wildcard),4,0.08
+review,microsoft-falcon.net,2,0.04
+review,amazonwebservices.com.cn,2,0.04
+review,*.chatgpt.site (hosting platform),1,0.02
+review,doxbox.io,1,0.02
+review,amazonwebservices.eu,1,0.02
+review,amazon.dev,1,0.02
+review,dosign.ch,1,0.02

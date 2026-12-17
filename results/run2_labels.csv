@@ -1,0 +1,14 @@
+group,label,rule,count,share
+flag,impersonation,I1,16,0.08
+flag,impersonation,I2,2,0.01
+flag,legitimate,L1,3,0.015
+flag,legitimate,L2,80,0.4
+flag,malicious,M2,3,0.015
+flag,parked,N1,60,0.3
+flag,parked,P1,1,0.005
+flag,uncertain,U1,35,0.175
+review,legitimate,L1,26,0.52
+review,legitimate,L2,3,0.06
+review,malicious,M2,1,0.02
+review,parked,N1,4,0.08
+review,uncertain,U1,16,0.32

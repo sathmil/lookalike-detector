@@ -1,0 +1,9 @@
+group,precision,bound,correct,n,value,ci95_low,ci95_high
+flag,headline,low (uncertain = wrong),21,200,0.105,0.0697,0.1552
+flag,headline,high (uncertain left out),21,165,0.1273,0.0848,0.1867
+flag,strict,low (uncertain = wrong),3,200,0.015,0.0051,0.0432
+flag,strict,high (uncertain left out),3,165,0.0182,0.0062,0.0521
+review,headline,low (uncertain = wrong),1,50,0.02,0.0035,0.105
+review,headline,high (uncertain left out),1,34,0.0294,0.0052,0.1492
+review,strict,low (uncertain = wrong),1,50,0.02,0.0035,0.105
+review,strict,high (uncertain left out),1,34,0.0294,0.0052,0.1492
