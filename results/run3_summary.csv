@@ -1,0 +1,2 @@
+run,note,started_at,ended_at,certificates,hostnames,unique,junk,flagged_hosts,reviewed_hosts,dns_checked,flag_pool,flags_removed_by_dns,review_pool,reviews_removed_by_dns
+3,1h after fixes af1214a,2026-12-17T16:56:01+00:00,2026-12-17T17:56:12+00:00,12920093,17798309,2406071,1557,432,8328,True,70,362,7376,951

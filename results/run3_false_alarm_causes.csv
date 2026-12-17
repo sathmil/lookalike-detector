@@ -1,0 +1,29 @@
+group,cause,count,share_of_sample
+flag,unregistered .ph names (registry wildcard),15,0.2143
+flag,xhmt.web.id,2,0.0286
+flag,register.com,2,0.0286
+flag,meusitehostgator.com.br,2,0.0286
+flag,*.cpanel.site (hosting platform),2,0.0286
+flag,mgmagda.com,2,0.0286
+flag,cecigroup.com,2,0.0286
+flag,*.kdns.fr (hosting platform),1,0.0143
+flag,dwizy22.my.id,1,0.0143
+flag,devinfoline.com,1,0.0143
+flag,caretooncards.com,1,0.0143
+flag,alwaysapplesupport.com,1,0.0143
+flag,*.pages.dev (hosting platform),1,0.0143
+flag,vibecodeapp.com,1,0.0143
+review,*.forgeblocks.com (hosting platform),2,0.04
+review,amazonwebservices.com.cn,2,0.04
+review,appee.co.uk,1,0.02
+review,*.pages.dev (hosting platform),1,0.02
+review,amazongamelift.com,1,0.02
+review,case-compass.online,1,0.02
+review,amazonasjornal.com.br,1,0.02
+review,open-networks.de,1,0.02
+review,wengo.fr,1,0.02
+review,opengl-tutorial.com,1,0.02
+review,capchase.com,1,0.02
+review,amazonwebservices.eu,1,0.02
+review,chaseautotransportgroup.com,1,0.02
+review,netflix.net,1,0.02
