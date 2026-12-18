@@ -25,6 +25,7 @@ import re
 import secrets
 import sqlite3
 import subprocess
+import time
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from typing import Callable
@@ -76,7 +77,10 @@ class Checker:
         """What the registry answers for a name that can't exist, e.g. zz-...-probe.ph."""
         if suffix not in self.probes:
             # two threads may both look up a new suffix: harmless, same answer
-            self.probes[suffix] = self.lookup("A", f"{self.probe_label}.{suffix}")
+            answer = self.lookup("A", f"{self.probe_label}.{suffix}")
+            if answer is None:
+                return None                 # the lookup failed: don't remember it, try again next time
+            self.probes[suffix] = answer
         return self.probes[suffix]
 
     def classify(self, domain: str, suffix: str) -> tuple[str, str]:
@@ -91,9 +95,29 @@ class Checker:
             return "unknown", "A lookup failed"
         if not a:
             return "gone", "no NS, no address"
-        if a == self.probe(suffix):
+        invented = self.probe(suffix)
+        if invented is None:
+            return "unknown", "invented-name lookup failed"
+        if a == invented:
             return "wildcard", f"A {', '.join(a)}, same as invented {self.probe_label}.{suffix}"
         return "no_ns", f"A {', '.join(a)}"
+
+def is_unregistered(hostname: str, lookup: Lookup = dig, tries: int = 3, wait: float = 5.0) -> bool:
+    """For the live worker: True only if DNS shows that nobody registered this hostname's domain.
+
+    Retries when DNS doesn't answer. If it never does, returns False, so the flag is kept.
+    """
+    n = _normalize.normalize(hostname)
+    if n is None or n.private_suffix:       # hosting platforms: customer names have no NS
+        return False
+    for attempt in range(tries):
+        if attempt:
+            time.sleep(wait)
+        # a new Checker each time: the worker runs for weeks, so it shouldn't trust an old answer
+        status, _ = Checker(lookup).classify(f"{n.registrable_label}.{n.suffix}", n.suffix)
+        if status != "unknown":
+            return status == "wildcard"
+    return False
 
 
 def check_run(conn: sqlite3.Connection, run_id: int, checker: Checker, workers: int = 8) -> Counter:

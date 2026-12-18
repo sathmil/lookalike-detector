@@ -3,7 +3,7 @@
 import importlib.util
 from pathlib import Path
 
-from detector.dnscheck import Checker, check_run
+from detector.dnscheck import Checker, check_run, is_unregistered
 from detector.store import init_db
 
 PARKING = ["162.4.84.242"]   # what the .ph registry answers for every name
@@ -92,3 +92,38 @@ def test_sample_pool_leaves_out_wildcard_names():
     conn = _db_with(["paypal-help.ph", "google.ph"])
     check_run(conn, 3, checker(), workers=1)
     assert [h for h, _ in sample.pool(conn, 3, "flag")] == ["google.ph"]
+
+
+
+def test_failed_invented_name_lookup_is_unknown_and_not_remembered():
+    """Without the invented name there's nothing to compare with, so it isn't evidence either way."""
+    answers = dict(FAKE_DNS)
+    del answers[("A", "probe.ph")]                  # this lookup fails
+    c = checker(answers)
+    assert c.classify("paypal-help.ph", "ph")[0] == "unknown"
+    answers[("A", "probe.ph")] = PARKING            # DNS recovers: the next check works
+    assert c.classify("paypal-help.ph", "ph")[0] == "wildcard"
+
+
+def ph_dns(failures=0):
+    """A fake .ph registry: no NS, and the parking address for every name. Fails `failures` times first."""
+    calls = []
+
+    def lookup(rtype, name):
+        calls.append(name)
+        if len(calls) <= failures:
+            return None
+        return [] if rtype == "NS" else PARKING
+    return lookup
+
+
+def test_is_unregistered_retries_when_dns_does_not_answer():
+    assert is_unregistered("www.paypal-help.ph", ph_dns(failures=2), wait=0)
+
+
+def test_is_unregistered_keeps_the_flag_if_dns_never_answers():
+    assert not is_unregistered("www.paypal-help.ph", ph_dns(failures=99), wait=0)
+
+
+def test_is_unregistered_skips_hosting_platforms():
+    assert not is_unregistered("paypal-login.pages.dev", ph_dns(), wait=0)

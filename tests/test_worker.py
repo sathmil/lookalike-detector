@@ -1,4 +1,7 @@
-"""Tests for the live worker's saving rules. Postgres is faked, so these run without Docker."""
+"""Tests for the live worker's saving rules. Postgres and DNS are faked, so these run offline."""
+
+import threading
+from concurrent.futures import wait
 
 import pytest
 
@@ -18,10 +21,13 @@ class FakeConn:
 
 
 class FakeDB:
-    """Stands in for save_flag(). `down` = unreachable; `bad` = hostnames it refuses."""
+    """Stands in for save_flag(). `down` = unreachable; `bad` = hostnames it refuses.
+
+    `unregistered` = hostnames the fake DNS check says nobody owns.
+    """
 
     def __init__(self):
-        self.saved, self.down, self.bad = [], False, set()
+        self.saved, self.down, self.bad, self.unregistered = [], False, set(), set()
 
     def connect(self):
         if self.down:
@@ -41,12 +47,14 @@ def db(monkeypatch):
     fake = FakeDB()
     monkeypatch.setattr(worker, "connect", fake.connect)
     monkeypatch.setattr(worker, "save_flag", fake.save_flag)
+    monkeypatch.setattr(worker, "is_unregistered", lambda host: host in fake.unregistered)
     return fake
 
 
 def feed(writer, stats, *hosts):
     msg = {"message_type": "certificate_update", "data": {"leaf_cert": {"all_domains": list(hosts)}}}
     process(msg, load_brands(), RecentSet(), writer, stats)
+    wait([dns for _, _, dns in writer.pending])     # let the background checks finish
 
 
 def test_only_flags_are_saved_but_everything_is_counted(db):
@@ -78,3 +86,26 @@ def test_one_bad_row_does_not_block_the_rest(db):
     feed(writer, LiveStats(), "paypal-login.com", "netflix-login.com")
     writer.flush()
     assert db.saved == ["netflix-login.com"] and writer.pending == []
+
+
+def test_unregistered_names_are_dropped(db):
+    db.unregistered = {"paypal-login.com.ph"}
+    writer = PgWriter(FakeConn())
+    feed(writer, LiveStats(), "paypal-login.com.ph", "netflix-login.com")
+    writer.flush()
+    assert db.saved == ["netflix-login.com"]
+    assert (writer.saved, writer.unregistered, writer.pending) == (1, 1, [])
+
+
+def test_flag_waits_until_its_dns_check_is_done(db, monkeypatch):
+    answer = threading.Event()                      # the fake DNS check blocks until this is set
+    monkeypatch.setattr(worker, "is_unregistered", lambda host: not answer.wait(timeout=10))
+    writer = PgWriter(FakeConn())
+    msg = {"message_type": "certificate_update", "data": {"leaf_cert": {"all_domains": ["paypal-login.com"]}}}
+    process(msg, load_brands(), RecentSet(), writer, LiveStats())
+    writer.flush()
+    assert db.saved == [] and len(writer.pending) == 1      # not checked yet: not saved, not lost
+
+    answer.set()
+    writer.close()                                  # waits for the check, then saves
+    assert db.saved == ["paypal-login.com"]
