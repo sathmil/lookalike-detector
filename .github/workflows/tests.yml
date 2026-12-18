@@ -1,0 +1,47 @@
+name: tests
+
+on: push                    # run on every push, to any branch
+
+permissions:
+  contents: read            # these jobs only need to read the code
+
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10     # stop a stuck run
+    services:
+      postgres:             # an empty database with the same version and login as compose.yaml
+        image: postgres:16
+        env:
+          POSTGRES_DB: lookalike
+          POSTGRES_USER: lookalike
+          POSTGRES_PASSWORD: local-dev-only
+        ports:
+          - "5432:5432"
+        options: >-
+          --health-cmd "pg_isready -h 127.0.0.1 -U lookalike"
+          --health-interval 2s
+          --health-retries 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: pytest -q
+
+  java:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: api
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: "17"
+          cache: maven
+      - run: ./mvnw -B test     # starts its own throwaway Postgres with Testcontainers

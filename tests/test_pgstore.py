@@ -4,6 +4,7 @@ Each test builds the tables in its own temporary schema (a folder for tables) an
 everything at the end, so your real rows are never touched.
 """
 
+import os
 from pathlib import Path
 
 import pytest
@@ -23,6 +24,8 @@ def conn():
     try:
         c = connect()
     except psycopg.OperationalError:
+        if os.environ.get("CI"):
+            raise                               # on GitHub a skipped test would look like a pass
         pytest.skip("Postgres isn't running (docker compose up -d --wait)")
     c.autocommit = False                        # one big transaction, undone below
     c.execute("CREATE SCHEMA pgstore_test")
