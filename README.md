@@ -1,6 +1,8 @@
 # Lookalike Domain Detector
 > Finds phishing domains that imitate real brands, as soon as their security certificates are issued.
 
+![tests](https://github.com/sathmil/lookalike-detector/actions/workflows/tests.yml/badge.svg)
+
 **19.8M** hostnames checked in 1 hour · precision **11% → 39–44%** after fixes · **24×** faster after profiling · **88** tests
 
 `Python` · `asyncio` · `SQLite` · `Docker` · `Certificate Transparency` · `DNS`

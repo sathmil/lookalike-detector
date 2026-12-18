@@ -45,3 +45,12 @@ jobs:
           java-version: "17"
           cache: maven
       - run: ./mvnw -B test     # starts its own throwaway Postgres with Testcontainers
+  extension:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    defaults:
+      run:
+        working-directory: extension
+    steps:
+      - uses: actions/checkout@v7
+      - run: npm test           # Node is already installed on GitHub's machines
