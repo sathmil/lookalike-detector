@@ -19,6 +19,3 @@ CREATE TABLE flag_reasons (
     evidence  TEXT NOT NULL,                              -- plain English, shown in the warning
     PRIMARY KEY (hostname, brand, detector)
 );
-
--- "What changed since my last sync?"
-CREATE INDEX flagged_domains_updated_at_idx ON flagged_domains (updated_at);
